@@ -1,0 +1,1820 @@
+[2026-05-14 17:53:19,783] [INFO] [__main__] ============================================================
+[2026-05-14 17:53:19,787] [INFO] [__main__] Satellite Ground Control — GUI Client → 127.0.0.1:9100
+[2026-05-14 17:53:19,788] [INFO] [__main__] ============================================================
+[2026-05-14 17:53:19,914] [INFO] [database] Database initialised: C:\cyber 30%\satellite_comm\satellite_comm.db
+[2026-05-14 17:53:19,955] [INFO] [operator_client] [OperatorClient] Connected to 127.0.0.1:9100
+[2026-05-14 17:53:19,955] [INFO] [__main__] Connected to operator server at 127.0.0.1:9100
+[2026-05-14 17:53:39,985] [INFO] [__main__] GUI started — showing login screen
+[2026-05-14 17:53:56,716] [INFO] [operator_client] [OperatorClient] Auth OK: E10 [Admin]
+[2026-05-14 17:53:56,854] [INFO] [gui_app] Login OK: E10 (Admin)
+[2026-05-14 17:54:02,727] [INFO] [__main__] ============================================================
+[2026-05-14 17:54:02,730] [INFO] [__main__] Satellite Ground Control — GUI Client → 127.0.0.1:9100
+[2026-05-14 17:54:02,730] [INFO] [__main__] ============================================================
+[2026-05-14 17:54:02,925] [INFO] [database] Database initialised: C:\cyber 30%\satellite_comm\satellite_comm.db
+[2026-05-14 17:54:03,199] [INFO] [operator_client] [OperatorClient] Connected to 127.0.0.1:9100
+[2026-05-14 17:54:03,200] [INFO] [__main__] Connected to operator server at 127.0.0.1:9100
+[2026-05-14 17:54:11,200] [INFO] [__main__] GUI started — showing login screen
+[2026-05-14 17:54:28,104] [INFO] [operator_client] [OperatorClient] Auth OK: admin [Admin]
+[2026-05-14 17:54:28,107] [INFO] [gui_app] Login OK: admin (Admin)
+[2026-05-14 17:57:42,874] [INFO] [__main__] GUI closing…
+[2026-05-14 17:57:42,877] [INFO] [operator_client] [OperatorClient] Recv loop ended
+[2026-05-14 17:57:42,877] [INFO] [operator_client] [OperatorClient] Disconnected
+[2026-05-14 17:57:43,794] [INFO] [__main__] GUI closing…
+[2026-05-14 17:57:43,794] [INFO] [operator_client] [OperatorClient] Recv loop ended
+[2026-05-14 17:57:43,794] [INFO] [operator_client] [OperatorClient] Disconnected
+[2026-05-14 19:34:29,327] [INFO] [__main__] ============================================================
+[2026-05-14 19:34:29,328] [INFO] [__main__] Satellite Ground Control — GUI Client → 127.0.0.1:9100
+[2026-05-14 19:34:29,328] [INFO] [__main__] ============================================================
+[2026-05-14 19:34:29,369] [INFO] [database] Database initialised: C:\cyber 30%\satellite_comm\satellite_comm.db
+[2026-05-14 19:34:29,377] [INFO] [operator_client] [OperatorClient] Connected to 127.0.0.1:9100
+[2026-05-14 19:34:29,377] [INFO] [__main__] Connected to operator server at 127.0.0.1:9100
+[2026-05-14 19:34:33,286] [INFO] [__main__] GUI started — showing login screen
+[2026-05-14 19:34:44,084] [INFO] [operator_client] [OperatorClient] Auth OK: E10 [Admin]
+[2026-05-14 19:34:44,086] [INFO] [gui_app] Login OK: E10 (Admin)
+[2026-05-14 19:45:20,082] [INFO] [__main__] GUI closing…
+[2026-05-14 19:45:20,082] [INFO] [operator_client] [OperatorClient] Recv loop ended
+[2026-05-14 19:45:20,084] [INFO] [operator_client] [OperatorClient] Disconnected
+[2026-05-14 20:17:03,598] [INFO] [__main__] ============================================================
+[2026-05-14 20:17:03,598] [INFO] [__main__] Satellite Ground Control — GUI Client → 127.0.0.1:9100
+[2026-05-14 20:17:03,598] [INFO] [__main__] ============================================================
+[2026-05-14 20:17:03,640] [INFO] [database] Database initialised: C:\cyber 30%\satellite_comm\satellite_comm.db
+[2026-05-14 20:17:03,650] [INFO] [operator_client] [OperatorClient] Connected to 127.0.0.1:9100
+[2026-05-14 20:17:03,650] [INFO] [__main__] Connected to operator server at 127.0.0.1:9100
+[2026-05-14 20:17:04,678] [INFO] [__main__] GUI started — showing login screen
+[2026-05-14 20:17:12,056] [INFO] [operator_client] [OperatorClient] Auth OK: E10 [Admin]
+[2026-05-14 20:17:12,058] [INFO] [gui_app] Login OK: E10 (Admin)
+[2026-05-14 20:22:19,909] [INFO] [__main__] GUI closing…
+[2026-05-14 20:22:19,910] [INFO] [operator_client] [OperatorClient] Recv loop ended
+[2026-05-14 20:22:19,910] [INFO] [operator_client] [OperatorClient] Disconnected
+[2026-05-14 20:25:43,826] [INFO] [__main__] ============================================================
+[2026-05-14 20:25:43,826] [INFO] [__main__] Satellite Ground Control System
+[2026-05-14 20:25:43,827] [INFO] [__main__] ============================================================
+[2026-05-14 20:25:44,836] [INFO] [__main__] No server found at 127.0.0.1:9100 — starting embedded backend (single-process mode)
+[2026-05-14 20:25:44,881] [INFO] [database] Database initialised: C:\cyber 30%\satellite_comm\satellite_comm.db
+[2026-05-14 20:25:44,937] [INFO] [satellite] [SAT-001] Satellite initialised. Ed25519 pub: 3ca5dcd59cd9a835...
+[2026-05-14 20:25:44,938] [INFO] [ground_station] [GROUND] Ground station initialised. Public key: e8345d298040f874...
+[2026-05-14 20:25:45,056] [INFO] [comm_server] שרת מאזין על 0.0.0.0:9000
+[2026-05-14 20:25:45,056] [INFO] [__main__] [embedded] Ground station on port 9000
+[2026-05-14 20:25:45,458] [INFO] [__main__] [embedded] Satellite started
+[2026-05-14 20:25:45,458] [INFO] [satellite] [SAT-001] Starting
+[2026-05-14 20:25:45,459] [INFO] [satellite] [SAT-001] SLEEPING → RECEIVING_COMMANDS
+[2026-05-14 20:25:45,459] [INFO] [anomaly_detector] Anomaly detector started
+[2026-05-14 20:25:45,460] [INFO] [satellite] [SAT-001] Entered range (orbit #0)
+[2026-05-14 20:25:45,461] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:25:45,461] [INFO] [comm_server] לקוח מחובר: CLIENT-0001 מ-('127.0.0.1', 59322)
+[2026-05-14 20:25:45,461] [INFO] [__main__] [embedded] Anomaly detector started
+[2026-05-14 20:25:45,465] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:25:45,465] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:25:45,466] [INFO] [ground_station] [GROUND] New client: CLIENT-0001 from ('127.0.0.1', 59322)
+[2026-05-14 20:25:45,469] [INFO] [satellite] [SAT-001] RECEIVING_COMMANDS → TRANSMITTING
+[2026-05-14 20:25:45,470] [INFO] [operator_server] [OperatorServer] Listening on port 9100
+[2026-05-14 20:25:45,470] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:25:45,472] [INFO] [__main__] [embedded] OperatorServer on port 9100
+[2026-05-14 20:25:45,474] [INFO] [satellite] [SAT-001] Hamming corrected 192 bits
+[2026-05-14 20:25:45,474] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:25:45,476] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:25:45,477] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:25:45,478] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:25:45,485] [INFO] [database] Database initialised: C:\cyber 30%\satellite_comm\satellite_comm.db
+[2026-05-14 20:25:45,487] [INFO] [operator_server] [OperatorServer] Client connected: 127.0.0.1:59324
+[2026-05-14 20:25:45,507] [INFO] [operator_client] [OperatorClient] Connected to 127.0.0.1:9100
+[2026-05-14 20:25:45,507] [INFO] [__main__] Connected to operator server at 127.0.0.1:9100
+[2026-05-14 20:25:46,008] [INFO] [__main__] GUI started — showing login screen
+[2026-05-14 20:25:46,472] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:25:46,472] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:25:46,473] [INFO] [satellite] [SAT-001] Hamming corrected 191 bits
+[2026-05-14 20:25:46,474] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:25:46,475] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:25:50,476] [INFO] [ground_station] [GROUND] Hamming corrected 11 bits
+[2026-05-14 20:25:51,483] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:25:51,485] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:25:53,513] [INFO] [operator_client] [OperatorClient] Auth OK: E10 [Admin]
+[2026-05-14 20:25:53,513] [INFO] [operator_server] [OperatorServer] Authenticated: E10 (Admin) from 127.0.0.1:59324
+[2026-05-14 20:25:53,515] [INFO] [gui_app] Login OK: E10 (Admin)
+[2026-05-14 20:25:56,486] [INFO] [comm_server] לקוח מחובר: CLIENT-0002 מ-('127.0.0.1', 59330)
+[2026-05-14 20:25:56,486] [INFO] [ground_station] [GROUND] New client: CLIENT-0002 from ('127.0.0.1', 59330)
+[2026-05-14 20:25:56,509] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:25:56,509] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:25:57,480] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:25:57,480] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:25:57,480] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:25:57,482] [INFO] [satellite] [SAT-001] Hamming corrected 185 bits
+[2026-05-14 20:25:57,483] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:25:57,485] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:25:57,486] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:26:00,484] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:26:01,616] [INFO] [satellite] [SAT-001] Hamming corrected 170 bits
+[2026-05-14 20:26:01,616] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:26:01,620] [INFO] [ground_station] [GROUND] Command sent: PRECISION_POINTING by E10
+[2026-05-14 20:26:05,489] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:26:06,622] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:26:06,622] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:26:11,624] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:26:11,624] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:26:11,624] [INFO] [comm_server] לקוח מחובר: CLIENT-0003 מ-('127.0.0.1', 51191)
+[2026-05-14 20:26:11,625] [INFO] [ground_station] [GROUND] New client: CLIENT-0003 from ('127.0.0.1', 51191)
+[2026-05-14 20:26:12,493] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:26:12,493] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:26:12,494] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:26:12,495] [INFO] [satellite] [SAT-001] Hamming corrected 197 bits
+[2026-05-14 20:26:12,496] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:26:12,498] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:26:12,498] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:26:15,498] [INFO] [ground_station] [GROUND] Hamming corrected 12 bits
+[2026-05-14 20:26:17,501] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:26:17,501] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:26:19,502] [WARNING] [anomaly_detector] [ANOMALY] [WARNING] battery_fast_drain: Fast battery drain: 22.0%/min
+[2026-05-14 20:26:22,502] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:26:22,502] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:26:22,502] [INFO] [comm_server] לקוח מחובר: CLIENT-0004 מ-('127.0.0.1', 51192)
+[2026-05-14 20:26:22,502] [INFO] [ground_station] [GROUND] New client: CLIENT-0004 from ('127.0.0.1', 51192)
+[2026-05-14 20:26:23,501] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:26:23,501] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:26:23,502] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:26:23,503] [INFO] [satellite] [SAT-001] Hamming corrected 188 bits
+[2026-05-14 20:26:23,505] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:26:23,506] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:26:23,507] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:26:25,506] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:26:28,510] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:26:28,510] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:26:33,511] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:26:33,511] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:26:33,511] [INFO] [comm_server] לקוח מחובר: CLIENT-0005 מ-('127.0.0.1', 51193)
+[2026-05-14 20:26:33,512] [INFO] [ground_station] [GROUND] New client: CLIENT-0005 from ('127.0.0.1', 51193)
+[2026-05-14 20:26:34,510] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:26:34,510] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:26:34,511] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:26:34,514] [INFO] [satellite] [SAT-001] Hamming corrected 183 bits
+[2026-05-14 20:26:34,514] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:26:34,516] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:26:34,517] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:26:35,515] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:26:39,521] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:26:39,521] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:26:44,522] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:26:44,523] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:26:44,523] [INFO] [comm_server] לקוח מחובר: CLIENT-0006 מ-('127.0.0.1', 50563)
+[2026-05-14 20:26:44,523] [INFO] [ground_station] [GROUND] New client: CLIENT-0006 from ('127.0.0.1', 50563)
+[2026-05-14 20:26:45,519] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:26:45,519] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:26:45,519] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:26:45,523] [INFO] [satellite] [SAT-001] Hamming corrected 189 bits
+[2026-05-14 20:26:45,524] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:26:45,527] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:26:45,528] [INFO] [ground_station] [GROUND] Hamming corrected 11 bits
+[2026-05-14 20:26:45,530] [INFO] [ground_station] [GROUND] Hamming corrected 13 bits
+[2026-05-14 20:26:49,508] [WARNING] [anomaly_detector] [ANOMALY] [WARNING] battery_fast_drain: Fast battery drain: 9.5%/min
+[2026-05-14 20:26:49,526] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:26:50,477] [WARNING] [comm_server] לקוח CLIENT-0001 - timeout, מנתק
+[2026-05-14 20:26:50,477] [INFO] [comm_server] לקוח מנותק: CLIENT-0001
+[2026-05-14 20:26:50,477] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0001
+[2026-05-14 20:26:50,527] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:26:50,534] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:26:50,534] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:26:55,534] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:26:55,534] [INFO] [comm_server] לקוח מחובר: CLIENT-0007 מ-('127.0.0.1', 51214)
+[2026-05-14 20:26:55,536] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:26:55,536] [INFO] [ground_station] [GROUND] New client: CLIENT-0007 from ('127.0.0.1', 51214)
+[2026-05-14 20:26:56,530] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:26:56,531] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:26:56,531] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:26:56,532] [INFO] [satellite] [SAT-001] Hamming corrected 190 bits
+[2026-05-14 20:26:56,533] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:26:56,534] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:26:56,535] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:27:00,538] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:27:01,541] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:27:01,541] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:27:05,490] [WARNING] [comm_server] לקוח CLIENT-0002 - timeout, מנתק
+[2026-05-14 20:27:05,490] [INFO] [comm_server] לקוח מנותק: CLIENT-0002
+[2026-05-14 20:27:05,490] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0002
+[2026-05-14 20:27:06,542] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:27:06,542] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:27:06,543] [INFO] [comm_server] לקוח מחובר: CLIENT-0008 מ-('127.0.0.1', 63638)
+[2026-05-14 20:27:06,543] [INFO] [ground_station] [GROUND] New client: CLIENT-0008 from ('127.0.0.1', 63638)
+[2026-05-14 20:27:07,543] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:27:07,543] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:27:07,544] [INFO] [satellite] [SAT-001] Hamming corrected 194 bits
+[2026-05-14 20:27:07,544] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:27:07,545] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:27:07,547] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:27:07,548] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:27:07,550] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:27:10,548] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:27:12,556] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:27:12,556] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:27:15,502] [WARNING] [comm_server] לקוח CLIENT-0003 - timeout, מנתק
+[2026-05-14 20:27:15,502] [INFO] [comm_server] לקוח מנותק: CLIENT-0003
+[2026-05-14 20:27:15,502] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0003
+[2026-05-14 20:27:17,557] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:27:17,558] [INFO] [comm_server] לקוח מחובר: CLIENT-0009 מ-('127.0.0.1', 62438)
+[2026-05-14 20:27:17,558] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:27:17,558] [INFO] [ground_station] [GROUND] New client: CLIENT-0009 from ('127.0.0.1', 62438)
+[2026-05-14 20:27:18,552] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:27:18,553] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:27:18,553] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:27:18,555] [INFO] [satellite] [SAT-001] Hamming corrected 195 bits
+[2026-05-14 20:27:18,556] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:27:18,559] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:27:18,560] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:27:20,559] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:27:22,670] [INFO] [__main__] Shutting down…
+[2026-05-14 20:27:22,671] [INFO] [operator_client] [OperatorClient] Recv loop ended
+[2026-05-14 20:27:22,671] [INFO] [operator_server] [OperatorServer] Client disconnected: 127.0.0.1:59324
+[2026-05-14 20:27:22,671] [INFO] [operator_client] [OperatorClient] Disconnected
+[2026-05-14 20:27:22,672] [INFO] [comm_server] לקוח מנותק: CLIENT-0004
+[2026-05-14 20:27:22,672] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0004
+[2026-05-14 20:27:22,672] [INFO] [comm_server] לקוח מנותק: CLIENT-0005
+[2026-05-14 20:27:22,673] [INFO] [comm_server] לקוח מנותק: CLIENT-0006
+[2026-05-14 20:27:22,673] [INFO] [comm_server] לקוח מנותק: CLIENT-0007
+[2026-05-14 20:27:22,673] [INFO] [comm_server] לקוח מנותק: CLIENT-0008
+[2026-05-14 20:27:22,673] [INFO] [comm_server] לקוח מנותק: CLIENT-0009
+[2026-05-14 20:27:22,673] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0005
+[2026-05-14 20:27:22,673] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0006
+[2026-05-14 20:27:22,674] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0007
+[2026-05-14 20:27:22,674] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0008
+[2026-05-14 20:27:22,674] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0009
+[2026-05-14 20:28:20,078] [INFO] [__main__] ============================================================
+[2026-05-14 20:28:20,079] [INFO] [__main__] Satellite Ground Control System
+[2026-05-14 20:28:20,079] [INFO] [__main__] ============================================================
+[2026-05-14 20:28:21,085] [INFO] [__main__] No server found at 127.0.0.1:9100 — starting embedded backend (single-process mode)
+[2026-05-14 20:28:21,134] [INFO] [database] Database initialised: C:\cyber 30%\satellite_comm\satellite_comm.db
+[2026-05-14 20:28:21,182] [INFO] [satellite] [SAT-001] Satellite initialised. Ed25519 pub: 068fcea4958d63c2...
+[2026-05-14 20:28:21,184] [INFO] [ground_station] [GROUND] Ground station initialised. Public key: 6bf75a49828e4827...
+[2026-05-14 20:28:21,304] [INFO] [comm_server] שרת מאזין על 0.0.0.0:9000
+[2026-05-14 20:28:21,304] [INFO] [__main__] [embedded] Ground station on port 9000
+[2026-05-14 20:28:21,706] [INFO] [__main__] [embedded] Satellite started
+[2026-05-14 20:28:21,706] [INFO] [satellite] [SAT-001] Starting
+[2026-05-14 20:28:21,707] [INFO] [anomaly_detector] Anomaly detector started
+[2026-05-14 20:28:21,707] [INFO] [satellite] [SAT-001] SLEEPING → RECEIVING_COMMANDS
+[2026-05-14 20:28:21,708] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:28:21,708] [INFO] [__main__] [embedded] Anomaly detector started
+[2026-05-14 20:28:21,710] [INFO] [satellite] [SAT-001] Entered range (orbit #0)
+[2026-05-14 20:28:21,711] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:28:21,711] [INFO] [comm_server] לקוח מחובר: CLIENT-0001 מ-('127.0.0.1', 52084)
+[2026-05-14 20:28:21,715] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:28:21,716] [INFO] [ground_station] [GROUND] New client: CLIENT-0001 from ('127.0.0.1', 52084)
+[2026-05-14 20:28:21,717] [INFO] [satellite] [SAT-001] RECEIVING_COMMANDS → TRANSMITTING
+[2026-05-14 20:28:21,718] [INFO] [operator_server] [OperatorServer] Listening on port 9100
+[2026-05-14 20:28:21,719] [INFO] [satellite] [SAT-001] Hamming corrected 188 bits
+[2026-05-14 20:28:21,720] [INFO] [__main__] [embedded] OperatorServer on port 9100
+[2026-05-14 20:28:21,720] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:28:21,723] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:28:21,723] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:28:21,725] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:28:21,730] [INFO] [database] Database initialised: C:\cyber 30%\satellite_comm\satellite_comm.db
+[2026-05-14 20:28:21,733] [INFO] [operator_server] [OperatorServer] Client connected: 127.0.0.1:52086
+[2026-05-14 20:28:21,752] [INFO] [operator_client] [OperatorClient] Connected to 127.0.0.1:9100
+[2026-05-14 20:28:21,754] [INFO] [__main__] Connected to operator server at 127.0.0.1:9100
+[2026-05-14 20:28:22,230] [INFO] [__main__] GUI started — showing login screen
+[2026-05-14 20:28:22,720] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:28:22,720] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:28:22,721] [INFO] [satellite] [SAT-001] Hamming corrected 196 bits
+[2026-05-14 20:28:22,722] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:28:22,725] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:28:26,725] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:28:26,726] [WARNING] [ground_station] [GROUND] Invalid signature from SAT-001!
+[2026-05-14 20:28:27,724] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:28:27,724] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:28:29,147] [INFO] [operator_server] [OperatorServer] Authenticated: E10 (Admin) from 127.0.0.1:52086
+[2026-05-14 20:28:29,147] [INFO] [operator_client] [OperatorClient] Auth OK: E10 [Admin]
+[2026-05-14 20:28:29,150] [INFO] [gui_app] Login OK: E10 (Admin)
+[2026-05-14 20:28:32,722] [INFO] [ground_station] [GROUND] Command sent: PRECISION_POINTING by E10
+[2026-05-14 20:28:32,726] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:28:32,727] [INFO] [comm_server] לקוח מחובר: CLIENT-0002 מ-('127.0.0.1', 59661)
+[2026-05-14 20:28:32,727] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:28:32,727] [INFO] [ground_station] [GROUND] New client: CLIENT-0002 from ('127.0.0.1', 59661)
+[2026-05-14 20:28:32,733] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:28:32,733] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:28:32,733] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:28:32,735] [INFO] [satellite] [SAT-001] Hamming corrected 191 bits
+[2026-05-14 20:28:32,735] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:28:32,735] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:28:32,736] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:28:36,737] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:28:36,741] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:28:37,739] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:28:37,739] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:28:42,740] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:28:42,740] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:28:42,740] [INFO] [comm_server] לקוח מחובר: CLIENT-0003 מ-('127.0.0.1', 59666)
+[2026-05-14 20:28:42,741] [INFO] [ground_station] [GROUND] New client: CLIENT-0003 from ('127.0.0.1', 59666)
+[2026-05-14 20:28:43,740] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:28:43,740] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:28:43,740] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:28:43,742] [INFO] [satellite] [SAT-001] Hamming corrected 187 bits
+[2026-05-14 20:28:43,743] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:28:43,745] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:28:43,745] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:28:46,745] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:28:48,751] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:28:48,751] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:28:53,752] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:28:53,752] [INFO] [comm_server] לקוח מחובר: CLIENT-0004 מ-('127.0.0.1', 61213)
+[2026-05-14 20:28:53,752] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:28:53,753] [INFO] [ground_station] [GROUND] New client: CLIENT-0004 from ('127.0.0.1', 61213)
+[2026-05-14 20:28:54,748] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:28:54,749] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:28:54,749] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:28:54,751] [INFO] [satellite] [SAT-001] Hamming corrected 183 bits
+[2026-05-14 20:28:54,751] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:28:54,754] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:28:54,755] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:28:54,756] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:28:55,746] [WARNING] [anomaly_detector] [ANOMALY] [WARNING] battery_fast_drain: Fast battery drain: 9.2%/min
+[2026-05-14 20:28:56,753] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:28:59,766] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:28:59,766] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:29:04,767] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:29:04,768] [INFO] [comm_server] לקוח מחובר: CLIENT-0005 מ-('127.0.0.1', 54682)
+[2026-05-14 20:29:04,768] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:29:04,768] [INFO] [ground_station] [GROUND] New client: CLIENT-0005 from ('127.0.0.1', 54682)
+[2026-05-14 20:29:05,757] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:29:05,758] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:29:05,758] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:29:05,760] [INFO] [satellite] [SAT-001] Hamming corrected 195 bits
+[2026-05-14 20:29:05,761] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:29:05,764] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:29:05,764] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:29:06,762] [INFO] [ground_station] [GROUND] Hamming corrected 13 bits
+[2026-05-14 20:29:10,769] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:29:10,769] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:29:15,770] [INFO] [comm_server] לקוח מחובר: CLIENT-0006 מ-('127.0.0.1', 54683)
+[2026-05-14 20:29:15,771] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:29:15,771] [INFO] [ground_station] [GROUND] New client: CLIENT-0006 from ('127.0.0.1', 54683)
+[2026-05-14 20:29:15,771] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:29:16,766] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:29:16,767] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:29:16,769] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:29:16,769] [INFO] [satellite] [SAT-001] Hamming corrected 188 bits
+[2026-05-14 20:29:16,770] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:29:16,774] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:29:16,775] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:29:16,777] [INFO] [ground_station] [GROUND] Hamming corrected 12 bits
+[2026-05-14 20:29:21,775] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:29:21,783] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:29:21,783] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:29:26,725] [WARNING] [comm_server] לקוח CLIENT-0001 - timeout, מנתק
+[2026-05-14 20:29:26,725] [INFO] [comm_server] לקוח מנותק: CLIENT-0001
+[2026-05-14 20:29:26,725] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0001
+[2026-05-14 20:29:26,784] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:29:26,785] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:29:26,785] [INFO] [comm_server] לקוח מחובר: CLIENT-0007 מ-('127.0.0.1', 54685)
+[2026-05-14 20:29:26,785] [INFO] [ground_station] [GROUND] New client: CLIENT-0007 from ('127.0.0.1', 54685)
+[2026-05-14 20:29:27,777] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:29:27,778] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:29:27,778] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:29:27,781] [INFO] [satellite] [SAT-001] Hamming corrected 193 bits
+[2026-05-14 20:29:27,781] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:29:27,783] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:29:27,784] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:29:27,786] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:29:31,785] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:29:32,793] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:29:32,793] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:29:36,742] [WARNING] [comm_server] לקוח CLIENT-0002 - timeout, מנתק
+[2026-05-14 20:29:36,742] [INFO] [comm_server] לקוח מנותק: CLIENT-0002
+[2026-05-14 20:29:36,742] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0002
+[2026-05-14 20:29:37,794] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:29:37,795] [INFO] [comm_server] לקוח מחובר: CLIENT-0008 מ-('127.0.0.1', 54687)
+[2026-05-14 20:29:37,795] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:29:37,795] [INFO] [ground_station] [GROUND] New client: CLIENT-0008 from ('127.0.0.1', 54687)
+[2026-05-14 20:29:38,787] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:29:38,788] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:29:38,788] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:29:38,791] [INFO] [satellite] [SAT-001] Hamming corrected 197 bits
+[2026-05-14 20:29:38,792] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:29:38,794] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:29:38,795] [INFO] [ground_station] [GROUND] Hamming corrected 13 bits
+[2026-05-14 20:29:41,794] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:29:43,803] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:29:43,803] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:29:46,744] [WARNING] [comm_server] לקוח CLIENT-0003 - timeout, מנתק
+[2026-05-14 20:29:46,744] [INFO] [comm_server] לקוח מנותק: CLIENT-0003
+[2026-05-14 20:29:46,744] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0003
+[2026-05-14 20:29:48,805] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:29:48,805] [INFO] [comm_server] לקוח מחובר: CLIENT-0009 מ-('127.0.0.1', 56093)
+[2026-05-14 20:29:48,806] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:29:48,806] [INFO] [ground_station] [GROUND] New client: CLIENT-0009 from ('127.0.0.1', 56093)
+[2026-05-14 20:29:49,797] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:29:49,797] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:29:49,799] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:29:49,799] [INFO] [satellite] [SAT-001] Hamming corrected 187 bits
+[2026-05-14 20:29:49,801] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:29:49,802] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:29:49,803] [INFO] [ground_station] [GROUND] Hamming corrected 14 bits
+[2026-05-14 20:29:49,803] [WARNING] [ground_station] [GROUND] Invalid signature from SAT-001!
+[2026-05-14 20:29:51,803] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:29:53,417] [INFO] [__main__] Shutting down…
+[2026-05-14 20:29:53,418] [INFO] [operator_server] [OperatorServer] Client disconnected: 127.0.0.1:52086
+[2026-05-14 20:29:53,418] [INFO] [operator_client] [OperatorClient] Recv loop ended
+[2026-05-14 20:29:53,418] [INFO] [operator_client] [OperatorClient] Disconnected
+[2026-05-14 20:29:53,419] [INFO] [comm_server] לקוח מנותק: CLIENT-0004
+[2026-05-14 20:29:53,419] [INFO] [comm_server] לקוח מנותק: CLIENT-0005
+[2026-05-14 20:29:53,420] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0004
+[2026-05-14 20:29:53,420] [INFO] [comm_server] לקוח מנותק: CLIENT-0006
+[2026-05-14 20:29:53,420] [INFO] [comm_server] לקוח מנותק: CLIENT-0007
+[2026-05-14 20:29:53,420] [INFO] [comm_server] לקוח מנותק: CLIENT-0008
+[2026-05-14 20:29:53,420] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0005
+[2026-05-14 20:29:53,420] [INFO] [comm_server] לקוח מנותק: CLIENT-0009
+[2026-05-14 20:29:53,421] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0006
+[2026-05-14 20:29:53,421] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0007
+[2026-05-14 20:29:53,421] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0008
+[2026-05-14 20:29:53,421] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0009
+[2026-05-14 20:32:16,243] [INFO] [__main__] ============================================================
+[2026-05-14 20:32:16,243] [INFO] [__main__] Satellite Ground Control System
+[2026-05-14 20:32:16,243] [INFO] [__main__] ============================================================
+[2026-05-14 20:32:17,248] [INFO] [__main__] No server found at 127.0.0.1:9100 — starting embedded backend (single-process mode)
+[2026-05-14 20:32:17,298] [INFO] [database] Database initialised: C:\cyber 30%\satellite_comm\satellite_comm.db
+[2026-05-14 20:32:17,337] [INFO] [satellite] [SAT-001] Satellite initialised. Ed25519 pub: fdb0a925b5fcc064...
+[2026-05-14 20:32:17,339] [INFO] [ground_station] [GROUND] Ground station initialised. Public key: 65c6afe5477af385...
+[2026-05-14 20:32:17,459] [INFO] [comm_server] שרת מאזין על 0.0.0.0:9000
+[2026-05-14 20:32:17,459] [INFO] [__main__] [embedded] Ground station on port 9000
+[2026-05-14 20:32:17,860] [INFO] [__main__] [embedded] Satellite started
+[2026-05-14 20:32:17,860] [INFO] [satellite] [SAT-001] Starting
+[2026-05-14 20:32:17,860] [INFO] [satellite] [SAT-001] SLEEPING → RECEIVING_COMMANDS
+[2026-05-14 20:32:17,860] [INFO] [anomaly_detector] Anomaly detector started
+[2026-05-14 20:32:17,860] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:32:17,861] [INFO] [satellite] [SAT-001] Entered range (orbit #0)
+[2026-05-14 20:32:17,861] [INFO] [comm_server] לקוח מחובר: CLIENT-0001 מ-('127.0.0.1', 49675)
+[2026-05-14 20:32:17,861] [INFO] [__main__] [embedded] Anomaly detector started
+[2026-05-14 20:32:17,861] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:32:17,862] [INFO] [ground_station] [GROUND] New client: CLIENT-0001 from ('127.0.0.1', 49675)
+[2026-05-14 20:32:17,862] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:32:17,864] [INFO] [satellite] [SAT-001] RECEIVING_COMMANDS → TRANSMITTING
+[2026-05-14 20:32:17,864] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:32:17,864] [INFO] [operator_server] [OperatorServer] Listening on port 9100
+[2026-05-14 20:32:17,865] [INFO] [__main__] [embedded] OperatorServer on port 9100
+[2026-05-14 20:32:17,866] [INFO] [satellite] [SAT-001] Hamming corrected 191 bits
+[2026-05-14 20:32:17,867] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:32:17,867] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:32:17,869] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:32:17,871] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:32:17,875] [INFO] [database] Database initialised: C:\cyber 30%\satellite_comm\satellite_comm.db
+[2026-05-14 20:32:17,876] [INFO] [operator_client] [OperatorClient] Connected to 127.0.0.1:9100
+[2026-05-14 20:32:17,876] [INFO] [operator_server] [OperatorServer] Client connected: 127.0.0.1:49677
+[2026-05-14 20:32:17,876] [INFO] [__main__] Connected to operator server at 127.0.0.1:9100
+[2026-05-14 20:32:18,385] [INFO] [__main__] GUI started — showing login screen
+[2026-05-14 20:32:18,866] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:32:18,866] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:32:18,867] [INFO] [satellite] [SAT-001] Hamming corrected 183 bits
+[2026-05-14 20:32:18,867] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:32:18,870] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:32:22,871] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:32:23,868] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:32:23,868] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:32:28,482] [INFO] [operator_server] [OperatorServer] Authenticated: E10 (Admin) from 127.0.0.1:49677
+[2026-05-14 20:32:28,482] [INFO] [operator_client] [OperatorClient] Auth OK: E10 [Admin]
+[2026-05-14 20:32:28,484] [INFO] [gui_app] Login OK: E10 (Admin)
+[2026-05-14 20:32:28,870] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:32:28,870] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:32:28,871] [INFO] [comm_server] לקוח מחובר: CLIENT-0002 מ-('127.0.0.1', 65341)
+[2026-05-14 20:32:28,871] [INFO] [ground_station] [GROUND] New client: CLIENT-0002 from ('127.0.0.1', 65341)
+[2026-05-14 20:32:28,874] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:32:28,874] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:32:28,875] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:32:28,877] [INFO] [satellite] [SAT-001] Hamming corrected 198 bits
+[2026-05-14 20:32:28,877] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:32:28,879] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:32:28,880] [INFO] [ground_station] [GROUND] Hamming corrected 12 bits
+[2026-05-14 20:32:32,253] [INFO] [satellite] [SAT-001] Hamming corrected 174 bits
+[2026-05-14 20:32:32,254] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:32:32,256] [INFO] [ground_station] [GROUND] Command sent: PRECISION_POINTING by E10
+[2026-05-14 20:32:32,879] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:32:32,882] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:32:37,260] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:32:37,260] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:32:42,261] [INFO] [comm_server] לקוח מחובר: CLIENT-0003 מ-('127.0.0.1', 51430)
+[2026-05-14 20:32:42,261] [INFO] [ground_station] [GROUND] New client: CLIENT-0003 from ('127.0.0.1', 51430)
+[2026-05-14 20:32:42,285] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:32:42,285] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:32:42,883] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:32:42,883] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:32:42,884] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:32:42,886] [INFO] [satellite] [SAT-001] Hamming corrected 187 bits
+[2026-05-14 20:32:42,886] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:32:42,887] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:32:42,887] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:32:42,890] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:32:47,891] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:32:47,891] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:32:47,892] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:32:47,892] [WARNING] [ground_station] [GROUND] Invalid signature from SAT-001!
+[2026-05-14 20:32:52,893] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:32:52,894] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:32:52,894] [INFO] [comm_server] לקוח מחובר: CLIENT-0004 מ-('127.0.0.1', 61843)
+[2026-05-14 20:32:52,894] [INFO] [ground_station] [GROUND] New client: CLIENT-0004 from ('127.0.0.1', 61843)
+[2026-05-14 20:32:52,895] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:32:53,895] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:32:53,895] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:32:53,897] [INFO] [satellite] [SAT-001] Hamming corrected 191 bits
+[2026-05-14 20:32:53,897] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:32:53,900] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:32:57,898] [INFO] [ground_station] [GROUND] Hamming corrected 11 bits
+[2026-05-14 20:32:58,906] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:32:58,906] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:33:03,907] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:33:03,907] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:33:03,907] [INFO] [comm_server] לקוח מחובר: CLIENT-0005 מ-('127.0.0.1', 60239)
+[2026-05-14 20:33:03,908] [INFO] [ground_station] [GROUND] New client: CLIENT-0005 from ('127.0.0.1', 60239)
+[2026-05-14 20:33:04,900] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:33:04,900] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:33:04,902] [INFO] [satellite] [SAT-001] Hamming corrected 196 bits
+[2026-05-14 20:33:04,902] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:33:04,902] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:33:04,904] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:33:04,905] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:33:07,907] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:33:09,909] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:33:09,909] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:33:14,910] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:33:14,911] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:33:14,911] [INFO] [comm_server] לקוח מחובר: CLIENT-0006 מ-('127.0.0.1', 60241)
+[2026-05-14 20:33:14,911] [INFO] [ground_station] [GROUND] New client: CLIENT-0006 from ('127.0.0.1', 60241)
+[2026-05-14 20:33:15,909] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:33:15,910] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:33:15,910] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:33:15,911] [INFO] [satellite] [SAT-001] Hamming corrected 190 bits
+[2026-05-14 20:33:15,912] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:33:15,915] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:33:15,916] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:33:17,914] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:33:20,918] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:33:20,918] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:33:22,871] [WARNING] [comm_server] לקוח CLIENT-0001 - timeout, מנתק
+[2026-05-14 20:33:22,871] [INFO] [comm_server] לקוח מנותק: CLIENT-0001
+[2026-05-14 20:33:22,871] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0001
+[2026-05-14 20:33:25,920] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:33:25,920] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:33:25,921] [INFO] [comm_server] לקוח מחובר: CLIENT-0007 מ-('127.0.0.1', 60243)
+[2026-05-14 20:33:25,921] [INFO] [ground_station] [GROUND] New client: CLIENT-0007 from ('127.0.0.1', 60243)
+[2026-05-14 20:33:26,918] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:33:26,918] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:33:26,918] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:33:26,920] [INFO] [satellite] [SAT-001] Hamming corrected 188 bits
+[2026-05-14 20:33:26,922] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:33:26,924] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:33:26,925] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:33:27,923] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:33:31,932] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:33:31,932] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:33:32,883] [WARNING] [comm_server] לקוח CLIENT-0002 - timeout, מנתק
+[2026-05-14 20:33:32,883] [INFO] [comm_server] לקוח מנותק: CLIENT-0002
+[2026-05-14 20:33:32,883] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0002
+[2026-05-14 20:33:36,933] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:33:36,934] [INFO] [comm_server] לקוח מחובר: CLIENT-0008 מ-('127.0.0.1', 55570)
+[2026-05-14 20:33:36,934] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:33:36,934] [INFO] [ground_station] [GROUND] New client: CLIENT-0008 from ('127.0.0.1', 55570)
+[2026-05-14 20:33:37,926] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:33:37,927] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:33:37,927] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:33:37,930] [INFO] [satellite] [SAT-001] Hamming corrected 184 bits
+[2026-05-14 20:33:37,930] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:33:37,933] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:33:37,934] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:33:37,935] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:33:42,935] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:33:42,941] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:33:42,941] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:33:47,896] [WARNING] [comm_server] לקוח CLIENT-0003 - timeout, מנתק
+[2026-05-14 20:33:47,896] [INFO] [comm_server] לקוח מנותק: CLIENT-0003
+[2026-05-14 20:33:47,896] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0003
+[2026-05-14 20:33:47,942] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:33:47,943] [INFO] [comm_server] לקוח מחובר: CLIENT-0009 מ-('127.0.0.1', 55566)
+[2026-05-14 20:33:47,943] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:33:47,943] [INFO] [ground_station] [GROUND] New client: CLIENT-0009 from ('127.0.0.1', 55566)
+[2026-05-14 20:33:48,937] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:33:48,938] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:33:48,938] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:33:48,940] [INFO] [satellite] [SAT-001] Hamming corrected 195 bits
+[2026-05-14 20:33:48,940] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:33:48,946] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:33:48,947] [INFO] [ground_station] [GROUND] Hamming corrected 11 bits
+[2026-05-14 20:33:52,943] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:33:53,944] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:33:53,944] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:33:57,899] [WARNING] [comm_server] לקוח CLIENT-0004 - timeout, מנתק
+[2026-05-14 20:33:57,899] [INFO] [comm_server] לקוח מנותק: CLIENT-0004
+[2026-05-14 20:33:57,899] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0004
+[2026-05-14 20:33:58,945] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:33:58,946] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:33:58,946] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:33:58,946] [INFO] [comm_server] לקוח מחובר: CLIENT-0010 מ-('127.0.0.1', 55567)
+[2026-05-14 20:33:58,948] [INFO] [ground_station] [GROUND] New client: CLIENT-0010 from ('127.0.0.1', 55567)
+[2026-05-14 20:33:58,949] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:33:59,948] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:33:59,950] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:33:59,951] [INFO] [satellite] [SAT-001] Hamming corrected 189 bits
+[2026-05-14 20:33:59,951] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:33:59,954] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:34:02,953] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:34:04,965] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:34:04,965] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:34:07,907] [WARNING] [comm_server] לקוח CLIENT-0005 - timeout, מנתק
+[2026-05-14 20:34:07,907] [INFO] [comm_server] לקוח מנותק: CLIENT-0005
+[2026-05-14 20:34:07,907] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0005
+[2026-05-14 20:34:09,966] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:34:09,967] [INFO] [comm_server] לקוח מחובר: CLIENT-0011 מ-('127.0.0.1', 53534)
+[2026-05-14 20:34:09,967] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:34:09,967] [INFO] [ground_station] [GROUND] New client: CLIENT-0011 from ('127.0.0.1', 53534)
+[2026-05-14 20:34:10,956] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:34:10,958] [INFO] [satellite] [SAT-001] Hamming corrected 188 bits
+[2026-05-14 20:34:10,958] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:34:10,958] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:34:10,960] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:34:10,963] [INFO] [ground_station] [GROUND] Hamming corrected 12 bits
+[2026-05-14 20:34:12,962] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:34:15,967] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:34:15,967] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:34:19,916] [WARNING] [comm_server] לקוח CLIENT-0006 - timeout, מנתק
+[2026-05-14 20:34:19,916] [INFO] [comm_server] לקוח מנותק: CLIENT-0006
+[2026-05-14 20:34:19,916] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0006
+[2026-05-14 20:34:20,968] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:34:20,968] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:34:20,969] [INFO] [comm_server] לקוח מחובר: CLIENT-0012 מ-('127.0.0.1', 51396)
+[2026-05-14 20:34:20,969] [INFO] [ground_station] [GROUND] New client: CLIENT-0012 from ('127.0.0.1', 51396)
+[2026-05-14 20:34:21,967] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:34:21,967] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:34:21,967] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:34:21,968] [INFO] [satellite] [SAT-001] Hamming corrected 197 bits
+[2026-05-14 20:34:21,969] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:34:21,972] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:34:21,972] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:34:22,972] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:34:26,972] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:34:26,972] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:34:27,923] [WARNING] [comm_server] לקוח CLIENT-0007 - timeout, מנתק
+[2026-05-14 20:34:27,923] [INFO] [comm_server] לקוח מנותק: CLIENT-0007
+[2026-05-14 20:34:27,923] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0007
+[2026-05-14 20:34:31,973] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:34:31,974] [INFO] [comm_server] לקוח מחובר: CLIENT-0013 מ-('127.0.0.1', 51399)
+[2026-05-14 20:34:31,974] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:34:31,974] [INFO] [ground_station] [GROUND] New client: CLIENT-0013 from ('127.0.0.1', 51399)
+[2026-05-14 20:34:31,976] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:34:31,977] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:34:31,977] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:34:31,979] [INFO] [satellite] [SAT-001] Hamming corrected 190 bits
+[2026-05-14 20:34:31,980] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:34:31,980] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:34:31,981] [INFO] [ground_station] [GROUND] Hamming corrected 14 bits
+[2026-05-14 20:34:32,981] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:34:36,992] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:34:36,992] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:34:41,995] [INFO] [comm_server] לקוח מחובר: CLIENT-0014 מ-('127.0.0.1', 61990)
+[2026-05-14 20:34:41,995] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:34:41,996] [INFO] [ground_station] [GROUND] New client: CLIENT-0014 from ('127.0.0.1', 61990)
+[2026-05-14 20:34:41,996] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:34:42,935] [WARNING] [comm_server] לקוח CLIENT-0008 - timeout, מנתק
+[2026-05-14 20:34:42,935] [INFO] [comm_server] לקוח מנותק: CLIENT-0008
+[2026-05-14 20:34:42,935] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0008
+[2026-05-14 20:34:42,985] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:34:42,985] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:34:42,985] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:34:42,987] [INFO] [satellite] [SAT-001] Hamming corrected 196 bits
+[2026-05-14 20:34:42,988] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:34:42,991] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:34:42,993] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:34:42,995] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:34:42,996] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:34:47,996] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:34:47,998] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:34:47,999] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:34:52,948] [WARNING] [comm_server] לקוח CLIENT-0009 - timeout, מנתק
+[2026-05-14 20:34:52,948] [INFO] [comm_server] לקוח מנותק: CLIENT-0009
+[2026-05-14 20:34:52,948] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0009
+[2026-05-14 20:34:53,000] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:34:53,000] [INFO] [comm_server] לקוח מחובר: CLIENT-0015 מ-('127.0.0.1', 61996)
+[2026-05-14 20:34:53,000] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:34:53,000] [INFO] [ground_station] [GROUND] New client: CLIENT-0015 from ('127.0.0.1', 61996)
+[2026-05-14 20:34:53,999] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:34:53,999] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:34:53,999] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:34:54,002] [INFO] [satellite] [SAT-001] Hamming corrected 188 bits
+[2026-05-14 20:34:54,002] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:34:54,006] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:34:54,008] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:34:58,006] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:34:58,007] [WARNING] [ground_station] [GROUND] Invalid signature from SAT-001!
+[2026-05-14 20:34:58,011] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:34:59,003] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:34:59,003] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:35:02,952] [WARNING] [comm_server] לקוח CLIENT-0010 - timeout, מנתק
+[2026-05-14 20:35:02,952] [INFO] [comm_server] לקוח מנותק: CLIENT-0010
+[2026-05-14 20:35:02,952] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0010
+[2026-05-14 20:35:04,004] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:35:04,005] [INFO] [comm_server] לקוח מחובר: CLIENT-0016 מ-('127.0.0.1', 56380)
+[2026-05-14 20:35:04,005] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:35:04,005] [INFO] [ground_station] [GROUND] New client: CLIENT-0016 from ('127.0.0.1', 56380)
+[2026-05-14 20:35:04,009] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:35:04,010] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:35:04,010] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:35:04,013] [INFO] [satellite] [SAT-001] Hamming corrected 191 bits
+[2026-05-14 20:35:04,014] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:35:04,016] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:35:04,016] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:35:08,016] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:35:09,030] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:35:09,030] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:35:12,962] [WARNING] [comm_server] לקוח CLIENT-0011 - timeout, מנתק
+[2026-05-14 20:35:12,962] [INFO] [comm_server] לקוח מנותק: CLIENT-0011
+[2026-05-14 20:35:12,962] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0011
+[2026-05-14 20:35:14,031] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:35:14,032] [INFO] [comm_server] לקוח מחובר: CLIENT-0017 מ-('127.0.0.1', 56381)
+[2026-05-14 20:35:14,032] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:35:14,032] [INFO] [ground_station] [GROUND] New client: CLIENT-0017 from ('127.0.0.1', 56381)
+[2026-05-14 20:35:15,019] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:35:15,020] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:35:15,020] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:35:15,022] [INFO] [satellite] [SAT-001] Hamming corrected 186 bits
+[2026-05-14 20:35:15,023] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:35:15,025] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:35:15,026] [INFO] [ground_station] [GROUND] Hamming corrected 11 bits
+[2026-05-14 20:35:15,027] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:35:18,026] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:35:20,036] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:35:20,036] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:35:25,036] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:35:25,036] [INFO] [comm_server] לקוח מחובר: CLIENT-0018 מ-('127.0.0.1', 56383)
+[2026-05-14 20:35:25,037] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:35:25,037] [INFO] [ground_station] [GROUND] New client: CLIENT-0018 from ('127.0.0.1', 56383)
+[2026-05-14 20:35:25,974] [WARNING] [comm_server] לקוח CLIENT-0012 - timeout, מנתק
+[2026-05-14 20:35:25,974] [INFO] [comm_server] לקוח מנותק: CLIENT-0012
+[2026-05-14 20:35:25,974] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0012
+[2026-05-14 20:35:26,029] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:35:26,030] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:35:26,030] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:35:26,032] [INFO] [satellite] [SAT-001] Hamming corrected 188 bits
+[2026-05-14 20:35:26,033] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:35:26,035] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:35:26,037] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:35:28,037] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:35:31,034] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:35:31,034] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:35:32,983] [WARNING] [comm_server] לקוח CLIENT-0013 - timeout, מנתק
+[2026-05-14 20:35:32,984] [INFO] [comm_server] לקוח מנותק: CLIENT-0013
+[2026-05-14 20:35:32,984] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0013
+[2026-05-14 20:35:36,035] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:35:36,036] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:35:36,036] [INFO] [comm_server] לקוח מחובר: CLIENT-0019 מ-('127.0.0.1', 51776)
+[2026-05-14 20:35:36,036] [INFO] [ground_station] [GROUND] New client: CLIENT-0019 from ('127.0.0.1', 51776)
+[2026-05-14 20:35:36,046] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:35:36,047] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:35:36,047] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:35:36,050] [INFO] [satellite] [SAT-001] Hamming corrected 197 bits
+[2026-05-14 20:35:36,050] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:35:36,050] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:35:36,053] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:35:38,052] [INFO] [ground_station] [GROUND] Hamming corrected 13 bits
+[2026-05-14 20:35:41,053] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:35:41,053] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:35:46,055] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:35:46,055] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:35:46,055] [INFO] [comm_server] לקוח מחובר: CLIENT-0020 מ-('127.0.0.1', 51781)
+[2026-05-14 20:35:46,055] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:35:46,058] [INFO] [ground_station] [GROUND] New client: CLIENT-0020 from ('127.0.0.1', 51781)
+[2026-05-14 20:35:46,061] [INFO] [ground_station] [GROUND] Hamming corrected 12 bits
+[2026-05-14 20:35:47,061] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:35:47,061] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:35:47,063] [INFO] [satellite] [SAT-001] Hamming corrected 187 bits
+[2026-05-14 20:35:47,064] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:35:47,067] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:35:47,995] [WARNING] [comm_server] לקוח CLIENT-0014 - timeout, מנתק
+[2026-05-14 20:35:47,995] [INFO] [comm_server] לקוח מנותק: CLIENT-0014
+[2026-05-14 20:35:47,995] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0014
+[2026-05-14 20:35:48,065] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:35:52,081] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:35:52,082] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:35:57,084] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:35:57,084] [INFO] [comm_server] לקוח מחובר: CLIENT-0021 מ-('127.0.0.1', 51384)
+[2026-05-14 20:35:57,085] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:35:57,085] [INFO] [ground_station] [GROUND] New client: CLIENT-0021 from ('127.0.0.1', 51384)
+[2026-05-14 20:35:58,011] [WARNING] [comm_server] לקוח CLIENT-0015 - timeout, מנתק
+[2026-05-14 20:35:58,011] [INFO] [comm_server] לקוח מנותק: CLIENT-0015
+[2026-05-14 20:35:58,012] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0015
+[2026-05-14 20:35:58,069] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:35:58,071] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:35:58,071] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:35:58,076] [INFO] [satellite] [SAT-001] Hamming corrected 188 bits
+[2026-05-14 20:35:58,077] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:35:58,077] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:35:58,078] [INFO] [ground_station] [GROUND] Hamming corrected 12 bits
+[2026-05-14 20:35:58,081] [INFO] [ground_station] [GROUND] Hamming corrected 13 bits
+[2026-05-14 20:36:03,081] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:36:03,086] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:36:03,086] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:36:08,016] [WARNING] [comm_server] לקוח CLIENT-0016 - timeout, מנתק
+[2026-05-14 20:36:08,016] [INFO] [comm_server] לקוח מנותק: CLIENT-0016
+[2026-05-14 20:36:08,016] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0016
+[2026-05-14 20:36:08,087] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:36:08,087] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:36:08,089] [INFO] [comm_server] לקוח מחובר: CLIENT-0022 מ-('127.0.0.1', 60863)
+[2026-05-14 20:36:08,089] [INFO] [ground_station] [GROUND] New client: CLIENT-0022 from ('127.0.0.1', 60863)
+[2026-05-14 20:36:09,086] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:36:09,086] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:36:09,086] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:36:09,089] [INFO] [satellite] [SAT-001] Hamming corrected 194 bits
+[2026-05-14 20:36:09,089] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:36:09,092] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:36:09,093] [INFO] [ground_station] [GROUND] Hamming corrected 12 bits
+[2026-05-14 20:36:13,093] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:36:14,101] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:36:14,101] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:36:18,025] [WARNING] [comm_server] לקוח CLIENT-0017 - timeout, מנתק
+[2026-05-14 20:36:18,025] [INFO] [comm_server] לקוח מנותק: CLIENT-0017
+[2026-05-14 20:36:18,025] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0017
+[2026-05-14 20:36:19,102] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:36:19,103] [INFO] [comm_server] לקוח מחובר: CLIENT-0023 מ-('127.0.0.1', 64086)
+[2026-05-14 20:36:19,103] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:36:19,103] [INFO] [ground_station] [GROUND] New client: CLIENT-0023 from ('127.0.0.1', 64086)
+[2026-05-14 20:36:20,098] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:36:20,098] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:36:20,098] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:36:20,100] [INFO] [satellite] [SAT-001] Hamming corrected 194 bits
+[2026-05-14 20:36:20,103] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:36:20,105] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:36:20,108] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:36:20,110] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:36:23,110] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:36:25,117] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:36:25,117] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:36:30,039] [WARNING] [comm_server] לקוח CLIENT-0018 - timeout, מנתק
+[2026-05-14 20:36:30,039] [INFO] [comm_server] לקוח מנותק: CLIENT-0018
+[2026-05-14 20:36:30,039] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0018
+[2026-05-14 20:36:30,118] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:36:30,119] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:36:30,119] [INFO] [comm_server] לקוח מחובר: CLIENT-0024 מ-('127.0.0.1', 64091)
+[2026-05-14 20:36:30,119] [INFO] [ground_station] [GROUND] New client: CLIENT-0024 from ('127.0.0.1', 64091)
+[2026-05-14 20:36:31,115] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:36:31,116] [INFO] [satellite] [SAT-001] Hamming corrected 194 bits
+[2026-05-14 20:36:31,116] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:36:31,116] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:36:31,120] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:36:31,121] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:36:33,121] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:36:35,122] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:36:36,120] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:36:36,120] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:36:38,052] [WARNING] [comm_server] לקוח CLIENT-0019 - timeout, מנתק
+[2026-05-14 20:36:38,052] [INFO] [comm_server] לקוח מנותק: CLIENT-0019
+[2026-05-14 20:36:38,052] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0019
+[2026-05-14 20:36:41,123] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:36:41,123] [INFO] [comm_server] לקוח מחובר: CLIENT-0025 מ-('127.0.0.1', 64084)
+[2026-05-14 20:36:41,123] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:36:41,123] [INFO] [ground_station] [GROUND] New client: CLIENT-0025 from ('127.0.0.1', 64084)
+[2026-05-14 20:36:41,125] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:36:41,126] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:36:41,126] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:36:41,130] [INFO] [satellite] [SAT-001] Hamming corrected 196 bits
+[2026-05-14 20:36:41,134] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:36:41,134] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:36:41,137] [INFO] [ground_station] [GROUND] Hamming corrected 11 bits
+[2026-05-14 20:36:43,135] [INFO] [satellite] [SAT-001] TRANSMITTING → SLEEPING
+[2026-05-14 20:36:43,136] [INFO] [satellite] [SAT-001] Left range
+[2026-05-14 20:36:46,149] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:36:46,149] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:36:48,064] [WARNING] [comm_server] לקוח CLIENT-0020 - timeout, מנתק
+[2026-05-14 20:36:48,064] [INFO] [comm_server] לקוח מנותק: CLIENT-0020
+[2026-05-14 20:36:48,065] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0020
+[2026-05-14 20:36:51,151] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:36:51,151] [INFO] [comm_server] לקוח מחובר: CLIENT-0026 מ-('127.0.0.1', 50925)
+[2026-05-14 20:36:51,151] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:36:51,152] [INFO] [ground_station] [GROUND] New client: CLIENT-0026 from ('127.0.0.1', 50925)
+[2026-05-14 20:36:56,154] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:36:56,154] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:37:01,156] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:37:01,157] [INFO] [comm_server] לקוח מחובר: CLIENT-0027 מ-('127.0.0.1', 52782)
+[2026-05-14 20:37:01,157] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:37:01,157] [INFO] [ground_station] [GROUND] New client: CLIENT-0027 from ('127.0.0.1', 52782)
+[2026-05-14 20:37:03,080] [WARNING] [comm_server] לקוח CLIENT-0021 - timeout, מנתק
+[2026-05-14 20:37:03,080] [INFO] [comm_server] לקוח מנותק: CLIENT-0021
+[2026-05-14 20:37:03,082] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0021
+[2026-05-14 20:37:06,163] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:37:06,163] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:37:11,164] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:37:11,165] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:37:11,165] [INFO] [comm_server] לקוח מחובר: CLIENT-0028 מ-('127.0.0.1', 59719)
+[2026-05-14 20:37:11,165] [INFO] [ground_station] [GROUND] New client: CLIENT-0028 from ('127.0.0.1', 59719)
+[2026-05-14 20:37:13,092] [WARNING] [comm_server] לקוח CLIENT-0022 - timeout, מנתק
+[2026-05-14 20:37:13,092] [INFO] [comm_server] לקוח מנותק: CLIENT-0022
+[2026-05-14 20:37:13,093] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0022
+[2026-05-14 20:37:16,180] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:37:16,180] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:37:18,149] [INFO] [satellite] [SAT-001] SLEEPING → RECEIVING_COMMANDS
+[2026-05-14 20:37:18,149] [INFO] [satellite] [SAT-001] Entered range (orbit #1)
+[2026-05-14 20:37:21,181] [INFO] [comm_server] לקוח מחובר: CLIENT-0029 מ-('127.0.0.1', 60885)
+[2026-05-14 20:37:21,182] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:37:21,182] [INFO] [ground_station] [GROUND] New client: CLIENT-0029 from ('127.0.0.1', 60885)
+[2026-05-14 20:37:21,182] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:37:22,152] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:37:22,153] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:37:22,154] [INFO] [satellite] [SAT-001] Transmitting 8 stored messages
+[2026-05-14 20:37:22,156] [INFO] [satellite] [SAT-001] Hamming corrected 188 bits
+[2026-05-14 20:37:22,159] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:37:22,164] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:37:22,169] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:37:22,173] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:37:22,176] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:37:22,178] [INFO] [ground_station] [GROUND] Hamming corrected 12 bits
+[2026-05-14 20:37:22,180] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:37:22,183] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:37:22,185] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:37:22,189] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:37:22,192] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:37:23,121] [WARNING] [comm_server] לקוח CLIENT-0023 - timeout, מנתק
+[2026-05-14 20:37:23,122] [INFO] [comm_server] לקוח מנותק: CLIENT-0023
+[2026-05-14 20:37:23,123] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0023
+[2026-05-14 20:37:23,175] [INFO] [satellite] [SAT-001] RECEIVING_COMMANDS → TRANSMITTING
+[2026-05-14 20:37:23,177] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:37:27,162] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:37:27,162] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:37:32,165] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:37:32,165] [INFO] [comm_server] לקוח מחובר: CLIENT-0030 מ-('127.0.0.1', 57220)
+[2026-05-14 20:37:32,165] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:37:32,166] [INFO] [ground_station] [GROUND] New client: CLIENT-0030 from ('127.0.0.1', 57220)
+[2026-05-14 20:37:32,194] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:37:32,194] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:37:32,195] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:37:32,199] [INFO] [satellite] [SAT-001] Hamming corrected 191 bits
+[2026-05-14 20:37:32,199] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:37:32,201] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:37:32,202] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:37:33,202] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:37:35,123] [WARNING] [comm_server] לקוח CLIENT-0024 - timeout, מנתק
+[2026-05-14 20:37:35,123] [INFO] [comm_server] לקוח מנותק: CLIENT-0024
+[2026-05-14 20:37:35,124] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0024
+[2026-05-14 20:37:37,206] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:37:37,206] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:37:41,138] [WARNING] [comm_server] לקוח CLIENT-0025 - timeout, מנתק
+[2026-05-14 20:37:41,138] [INFO] [comm_server] לקוח מנותק: CLIENT-0025
+[2026-05-14 20:37:41,138] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0025
+[2026-05-14 20:37:42,208] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:37:42,208] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:37:42,209] [INFO] [comm_server] לקוח מחובר: CLIENT-0031 מ-('127.0.0.1', 57038)
+[2026-05-14 20:37:42,209] [INFO] [ground_station] [GROUND] New client: CLIENT-0031 from ('127.0.0.1', 57038)
+[2026-05-14 20:37:43,208] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:37:43,208] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:37:43,208] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:37:43,213] [INFO] [satellite] [SAT-001] Hamming corrected 190 bits
+[2026-05-14 20:37:43,215] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:37:43,215] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:37:43,217] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:37:43,221] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:37:48,216] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:37:48,216] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:37:51,150] [WARNING] [comm_server] לקוח CLIENT-0026 - timeout, מנתק
+[2026-05-14 20:37:51,150] [INFO] [comm_server] לקוח מנותק: CLIENT-0026
+[2026-05-14 20:37:51,150] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0026
+[2026-05-14 20:37:53,218] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:37:53,219] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:37:53,219] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:37:53,219] [INFO] [comm_server] לקוח מחובר: CLIENT-0032 מ-('127.0.0.1', 64044)
+[2026-05-14 20:37:53,220] [INFO] [ground_station] [GROUND] New client: CLIENT-0032 from ('127.0.0.1', 64044)
+[2026-05-14 20:37:53,223] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:37:53,227] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:37:53,229] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:37:54,227] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:37:54,227] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:37:54,230] [INFO] [satellite] [SAT-001] Hamming corrected 189 bits
+[2026-05-14 20:37:54,230] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:37:54,234] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:37:58,230] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:37:59,239] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:37:59,239] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:38:01,157] [WARNING] [comm_server] לקוח CLIENT-0027 - timeout, מנתק
+[2026-05-14 20:38:01,157] [INFO] [comm_server] לקוח מנותק: CLIENT-0027
+[2026-05-14 20:38:01,158] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0027
+[2026-05-14 20:38:04,240] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:38:04,242] [INFO] [comm_server] לקוח מחובר: CLIENT-0033 מ-('127.0.0.1', 64046)
+[2026-05-14 20:38:04,242] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:38:04,242] [INFO] [ground_station] [GROUND] New client: CLIENT-0033 from ('127.0.0.1', 64046)
+[2026-05-14 20:38:05,234] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:38:05,235] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:38:05,235] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:38:05,239] [INFO] [satellite] [SAT-001] Hamming corrected 190 bits
+[2026-05-14 20:38:05,240] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:38:05,243] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:38:05,244] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:38:08,243] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:38:10,244] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:38:10,248] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:38:11,164] [WARNING] [comm_server] לקוח CLIENT-0028 - timeout, מנתק
+[2026-05-14 20:38:11,164] [INFO] [comm_server] לקוח מנותק: CLIENT-0028
+[2026-05-14 20:38:11,165] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0028
+[2026-05-14 20:38:15,251] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:38:15,252] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:38:15,252] [INFO] [comm_server] לקוח מחובר: CLIENT-0034 מ-('127.0.0.1', 64048)
+[2026-05-14 20:38:15,253] [INFO] [ground_station] [GROUND] New client: CLIENT-0034 from ('127.0.0.1', 64048)
+[2026-05-14 20:38:15,254] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:38:15,254] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:38:15,255] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:38:15,256] [INFO] [satellite] [SAT-001] Hamming corrected 187 bits
+[2026-05-14 20:38:15,256] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:38:15,260] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:38:15,261] [INFO] [ground_station] [GROUND] Hamming corrected 12 bits
+[2026-05-14 20:38:18,261] [INFO] [ground_station] [GROUND] Hamming corrected 12 bits
+[2026-05-14 20:38:20,259] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:38:20,259] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:38:23,178] [WARNING] [comm_server] לקוח CLIENT-0029 - timeout, מנתק
+[2026-05-14 20:38:23,178] [INFO] [comm_server] לקוח מנותק: CLIENT-0029
+[2026-05-14 20:38:23,179] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0029
+[2026-05-14 20:38:25,260] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:38:25,262] [INFO] [comm_server] לקוח מחובר: CLIENT-0035 מ-('127.0.0.1', 57355)
+[2026-05-14 20:38:25,262] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:38:25,262] [INFO] [ground_station] [GROUND] New client: CLIENT-0035 from ('127.0.0.1', 57355)
+[2026-05-14 20:38:25,265] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:38:25,266] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:38:25,267] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:38:25,273] [INFO] [satellite] [SAT-001] Hamming corrected 188 bits
+[2026-05-14 20:38:25,274] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:38:25,276] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:38:25,278] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:38:25,281] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:38:28,278] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:38:30,282] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:38:30,282] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:38:35,284] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:38:35,285] [INFO] [comm_server] לקוח מחובר: CLIENT-0036 מ-('127.0.0.1', 57359)
+[2026-05-14 20:38:35,285] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:38:35,286] [INFO] [ground_station] [GROUND] New client: CLIENT-0036 from ('127.0.0.1', 57359)
+[2026-05-14 20:38:36,282] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:38:36,282] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:38:36,283] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:38:36,288] [INFO] [satellite] [SAT-001] Hamming corrected 189 bits
+[2026-05-14 20:38:36,289] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:38:36,290] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:38:36,291] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:38:37,205] [WARNING] [comm_server] לקוח CLIENT-0030 - timeout, מנתק
+[2026-05-14 20:38:37,205] [INFO] [comm_server] לקוח מנותק: CLIENT-0030
+[2026-05-14 20:38:37,206] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0030
+[2026-05-14 20:38:38,292] [INFO] [ground_station] [GROUND] Hamming corrected 11 bits
+[2026-05-14 20:38:41,294] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:38:41,295] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:38:43,220] [WARNING] [comm_server] לקוח CLIENT-0031 - timeout, מנתק
+[2026-05-14 20:38:43,220] [INFO] [comm_server] לקוח מנותק: CLIENT-0031
+[2026-05-14 20:38:43,221] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0031
+[2026-05-14 20:38:46,297] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:38:46,297] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:38:46,298] [INFO] [comm_server] לקוח מחובר: CLIENT-0037 מ-('127.0.0.1', 55969)
+[2026-05-14 20:38:46,298] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:38:46,300] [INFO] [ground_station] [GROUND] New client: CLIENT-0037 from ('127.0.0.1', 55969)
+[2026-05-14 20:38:46,302] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:38:47,302] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:38:47,304] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:38:47,307] [INFO] [satellite] [SAT-001] Hamming corrected 187 bits
+[2026-05-14 20:38:47,307] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:38:47,315] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:38:48,307] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:38:52,314] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:38:52,314] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:38:57,315] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:38:57,315] [INFO] [comm_server] לקוח מחובר: CLIENT-0038 מ-('127.0.0.1', 52680)
+[2026-05-14 20:38:57,316] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:38:57,316] [INFO] [ground_station] [GROUND] New client: CLIENT-0038 from ('127.0.0.1', 52680)
+[2026-05-14 20:38:58,229] [WARNING] [comm_server] לקוח CLIENT-0032 - timeout, מנתק
+[2026-05-14 20:38:58,229] [INFO] [comm_server] לקוח מנותק: CLIENT-0032
+[2026-05-14 20:38:58,230] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0032
+[2026-05-14 20:38:58,312] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:38:58,314] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:38:58,314] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:38:58,320] [INFO] [satellite] [SAT-001] Hamming corrected 186 bits
+[2026-05-14 20:38:58,323] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:38:58,325] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:38:58,328] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:38:58,332] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:38:58,335] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:39:03,333] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:39:03,334] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:39:03,335] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:39:08,251] [WARNING] [comm_server] לקוח CLIENT-0033 - timeout, מנתק
+[2026-05-14 20:39:08,251] [INFO] [comm_server] לקוח מנותק: CLIENT-0033
+[2026-05-14 20:39:08,252] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0033
+[2026-05-14 20:39:08,338] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:39:08,338] [INFO] [comm_server] לקוח מחובר: CLIENT-0039 מ-('127.0.0.1', 52681)
+[2026-05-14 20:39:08,339] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:39:08,339] [INFO] [ground_station] [GROUND] New client: CLIENT-0039 from ('127.0.0.1', 52681)
+[2026-05-14 20:39:09,338] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:39:09,339] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:39:09,339] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:39:09,344] [INFO] [satellite] [SAT-001] Hamming corrected 184 bits
+[2026-05-14 20:39:09,345] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:39:09,348] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:39:09,349] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:39:13,349] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:39:13,353] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:39:14,346] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:39:14,346] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:39:18,260] [WARNING] [comm_server] לקוח CLIENT-0034 - timeout, מנתק
+[2026-05-14 20:39:18,260] [INFO] [comm_server] לקוח מנותק: CLIENT-0034
+[2026-05-14 20:39:18,260] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0034
+[2026-05-14 20:39:19,348] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:39:19,350] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:39:19,351] [INFO] [comm_server] לקוח מחובר: CLIENT-0040 מ-('127.0.0.1', 64926)
+[2026-05-14 20:39:19,351] [INFO] [ground_station] [GROUND] New client: CLIENT-0040 from ('127.0.0.1', 64926)
+[2026-05-14 20:39:19,359] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:39:19,359] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:39:19,360] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:39:19,363] [INFO] [satellite] [SAT-001] Hamming corrected 196 bits
+[2026-05-14 20:39:19,364] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:39:19,368] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:39:19,371] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:39:23,370] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:39:24,368] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:39:24,369] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:39:28,278] [WARNING] [comm_server] לקוח CLIENT-0035 - timeout, מנתק
+[2026-05-14 20:39:28,278] [INFO] [comm_server] לקוח מנותק: CLIENT-0035
+[2026-05-14 20:39:28,279] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0035
+[2026-05-14 20:39:29,371] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:39:29,372] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:39:29,372] [INFO] [comm_server] לקוח מחובר: CLIENT-0041 מ-('127.0.0.1', 49674)
+[2026-05-14 20:39:29,373] [INFO] [ground_station] [GROUND] New client: CLIENT-0041 from ('127.0.0.1', 49674)
+[2026-05-14 20:39:29,378] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:39:29,378] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:39:29,380] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:39:29,384] [INFO] [satellite] [SAT-001] Hamming corrected 193 bits
+[2026-05-14 20:39:29,392] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:39:29,394] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:39:29,399] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:39:33,427] [INFO] [ground_station] [GROUND] Hamming corrected 16 bits
+[2026-05-14 20:39:34,416] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:39:34,418] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:39:39,424] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:39:39,425] [INFO] [comm_server] לקוח מחובר: CLIENT-0042 מ-('127.0.0.1', 58715)
+[2026-05-14 20:39:39,425] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:39:39,425] [INFO] [ground_station] [GROUND] New client: CLIENT-0042 from ('127.0.0.1', 58715)
+[2026-05-14 20:39:39,431] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:39:39,432] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:39:39,433] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:39:39,438] [INFO] [satellite] [SAT-001] Hamming corrected 200 bits
+[2026-05-14 20:39:39,439] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:39:39,441] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:39:39,442] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:39:40,302] [WARNING] [comm_server] לקוח CLIENT-0036 - timeout, מנתק
+[2026-05-14 20:39:40,316] [INFO] [comm_server] לקוח מנותק: CLIENT-0036
+[2026-05-14 20:39:40,323] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0036
+[2026-05-14 20:39:43,443] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:39:44,450] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:39:44,450] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:39:48,308] [WARNING] [comm_server] לקוח CLIENT-0037 - timeout, מנתק
+[2026-05-14 20:39:48,308] [INFO] [comm_server] לקוח מנותק: CLIENT-0037
+[2026-05-14 20:39:48,309] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0037
+[2026-05-14 20:39:49,451] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:39:49,453] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:39:49,454] [INFO] [comm_server] לקוח מחובר: CLIENT-0043 מ-('127.0.0.1', 60524)
+[2026-05-14 20:39:49,454] [INFO] [ground_station] [GROUND] New client: CLIENT-0043 from ('127.0.0.1', 60524)
+[2026-05-14 20:39:50,448] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:39:50,449] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:39:50,449] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:39:50,454] [INFO] [satellite] [SAT-001] Hamming corrected 195 bits
+[2026-05-14 20:39:50,455] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:39:50,456] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:39:50,459] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:39:53,458] [INFO] [ground_station] [GROUND] Hamming corrected 14 bits
+[2026-05-14 20:39:55,459] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:39:55,459] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:40:00,461] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:40:00,461] [INFO] [comm_server] לקוח מחובר: CLIENT-0044 מ-('127.0.0.1', 60526)
+[2026-05-14 20:40:00,462] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:40:00,462] [INFO] [ground_station] [GROUND] New client: CLIENT-0044 from ('127.0.0.1', 60526)
+[2026-05-14 20:40:01,462] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:40:01,463] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:40:01,463] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:40:01,466] [INFO] [satellite] [SAT-001] Hamming corrected 183 bits
+[2026-05-14 20:40:01,467] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:40:01,472] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:40:01,474] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:40:03,332] [WARNING] [comm_server] לקוח CLIENT-0038 - timeout, מנתק
+[2026-05-14 20:40:03,332] [INFO] [comm_server] לקוח מנותק: CLIENT-0038
+[2026-05-14 20:40:03,332] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0038
+[2026-05-14 20:40:03,469] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:40:05,563] [INFO] [__main__] Shutting down…
+[2026-05-14 20:40:05,565] [INFO] [operator_client] [OperatorClient] Recv loop ended
+[2026-05-14 20:40:05,566] [INFO] [operator_server] [OperatorServer] Client disconnected: 127.0.0.1:49677
+[2026-05-14 20:40:05,566] [INFO] [operator_client] [OperatorClient] Disconnected
+[2026-05-14 20:40:05,571] [INFO] [comm_server] לקוח מנותק: CLIENT-0039
+[2026-05-14 20:40:05,571] [INFO] [comm_server] לקוח מנותק: CLIENT-0040
+[2026-05-14 20:40:05,572] [INFO] [comm_server] לקוח מנותק: CLIENT-0041
+[2026-05-14 20:40:05,572] [INFO] [comm_server] לקוח מנותק: CLIENT-0042
+[2026-05-14 20:40:05,572] [INFO] [comm_server] לקוח מנותק: CLIENT-0043
+[2026-05-14 20:40:05,572] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0039
+[2026-05-14 20:40:05,572] [INFO] [comm_server] לקוח מנותק: CLIENT-0044
+[2026-05-14 20:40:05,573] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0040
+[2026-05-14 20:40:05,574] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0041
+[2026-05-14 20:40:05,574] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0042
+[2026-05-14 20:40:05,575] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0043
+[2026-05-14 20:40:05,579] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0044
+[2026-05-14 20:40:21,060] [INFO] [__main__] ============================================================
+[2026-05-14 20:40:21,060] [INFO] [__main__] Satellite Ground Control System
+[2026-05-14 20:40:21,061] [INFO] [__main__] ============================================================
+[2026-05-14 20:40:22,066] [INFO] [__main__] No server found at 127.0.0.1:9100 — starting embedded backend (single-process mode)
+[2026-05-14 20:40:22,117] [INFO] [database] Database initialised: C:\cyber 30%\satellite_comm\satellite_comm.db
+[2026-05-14 20:40:22,169] [INFO] [satellite] [SAT-001] Satellite initialised. Ed25519 pub: f2fa13fd8b587c38...
+[2026-05-14 20:40:22,170] [INFO] [ground_station] [GROUND] Ground station initialised. Public key: 37fe84683f62dedf...
+[2026-05-14 20:40:22,297] [INFO] [comm_server] שרת מאזין על 0.0.0.0:9000
+[2026-05-14 20:40:22,297] [INFO] [__main__] [embedded] Ground station on port 9000
+[2026-05-14 20:40:22,698] [INFO] [__main__] [embedded] Satellite started
+[2026-05-14 20:40:22,698] [INFO] [satellite] [SAT-001] Starting
+[2026-05-14 20:40:22,698] [INFO] [satellite] [SAT-001] SLEEPING → RECEIVING_COMMANDS
+[2026-05-14 20:40:22,698] [INFO] [anomaly_detector] Anomaly detector started
+[2026-05-14 20:40:22,699] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:40:22,699] [INFO] [satellite] [SAT-001] Entered range (orbit #0)
+[2026-05-14 20:40:22,699] [INFO] [comm_server] לקוח מחובר: CLIENT-0001 מ-('127.0.0.1', 53661)
+[2026-05-14 20:40:22,699] [INFO] [__main__] [embedded] Anomaly detector started
+[2026-05-14 20:40:22,699] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:40:22,700] [INFO] [ground_station] [GROUND] New client: CLIENT-0001 from ('127.0.0.1', 53661)
+[2026-05-14 20:40:22,700] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:40:22,702] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:40:22,702] [INFO] [satellite] [SAT-001] RECEIVING_COMMANDS → TRANSMITTING
+[2026-05-14 20:40:22,703] [INFO] [operator_server] [OperatorServer] Listening on port 9100
+[2026-05-14 20:40:22,703] [INFO] [satellite] [SAT-001] Hamming corrected 189 bits
+[2026-05-14 20:40:22,703] [INFO] [__main__] [embedded] OperatorServer on port 9100
+[2026-05-14 20:40:22,705] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:40:22,707] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:40:22,709] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:40:22,710] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:40:22,715] [INFO] [database] Database initialised: C:\cyber 30%\satellite_comm\satellite_comm.db
+[2026-05-14 20:40:22,716] [INFO] [operator_client] [OperatorClient] Connected to 127.0.0.1:9100
+[2026-05-14 20:40:22,716] [INFO] [operator_server] [OperatorServer] Client connected: 127.0.0.1:53663
+[2026-05-14 20:40:22,716] [INFO] [__main__] Connected to operator server at 127.0.0.1:9100
+[2026-05-14 20:40:23,226] [INFO] [__main__] GUI started — showing login screen
+[2026-05-14 20:40:23,704] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:40:23,704] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:40:23,705] [INFO] [satellite] [SAT-001] Hamming corrected 188 bits
+[2026-05-14 20:40:23,706] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:40:23,707] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:40:27,711] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:40:28,717] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:40:28,718] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:40:28,830] [INFO] [operator_server] [OperatorServer] Authenticated: admin (Admin) from 127.0.0.1:53663
+[2026-05-14 20:40:28,830] [INFO] [operator_client] [OperatorClient] Auth OK: admin [Admin]
+[2026-05-14 20:40:28,832] [INFO] [gui_app] Login OK: admin (Admin)
+[2026-05-14 20:40:33,720] [INFO] [comm_server] לקוח מחובר: CLIENT-0002 מ-('127.0.0.1', 53665)
+[2026-05-14 20:40:33,720] [INFO] [ground_station] [GROUND] New client: CLIENT-0002 from ('127.0.0.1', 53665)
+[2026-05-14 20:40:33,736] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:40:33,736] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:40:34,712] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:40:34,712] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:40:34,712] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:40:34,713] [INFO] [satellite] [SAT-001] Hamming corrected 187 bits
+[2026-05-14 20:40:34,714] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:40:34,717] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:40:34,718] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:40:37,718] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:40:39,145] [INFO] [satellite] [SAT-001] Hamming corrected 180 bits
+[2026-05-14 20:40:39,147] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:40:39,149] [INFO] [ground_station] [GROUND] Command sent: PRECISION_POINTING by admin
+[2026-05-14 20:40:42,720] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:40:44,155] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:40:44,155] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:40:49,156] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:40:49,156] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:40:49,156] [INFO] [comm_server] לקוח מחובר: CLIENT-0003 מ-('127.0.0.1', 58185)
+[2026-05-14 20:40:49,157] [INFO] [ground_station] [GROUND] New client: CLIENT-0003 from ('127.0.0.1', 58185)
+[2026-05-14 20:40:49,723] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:40:49,724] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:40:49,724] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:40:49,726] [INFO] [satellite] [SAT-001] Hamming corrected 186 bits
+[2026-05-14 20:40:49,726] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:40:49,729] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:40:49,730] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:40:52,729] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:40:52,732] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:40:54,729] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:40:54,729] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:40:56,738] [WARNING] [anomaly_detector] [ANOMALY] [WARNING] battery_fast_drain: Fast battery drain: 18.9%/min
+[2026-05-14 20:40:59,730] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:40:59,731] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:40:59,731] [INFO] [comm_server] לקוח מחובר: CLIENT-0004 מ-('127.0.0.1', 58187)
+[2026-05-14 20:40:59,731] [INFO] [ground_station] [GROUND] New client: CLIENT-0004 from ('127.0.0.1', 58187)
+[2026-05-14 20:40:59,734] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:40:59,734] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:40:59,734] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:40:59,737] [INFO] [satellite] [SAT-001] Hamming corrected 183 bits
+[2026-05-14 20:40:59,738] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:40:59,740] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:40:59,741] [INFO] [ground_station] [GROUND] Hamming corrected 11 bits
+[2026-05-14 20:41:02,741] [INFO] [ground_station] [GROUND] Hamming corrected 13 bits
+[2026-05-14 20:41:04,746] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:41:04,746] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:41:09,747] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:41:09,747] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:41:09,748] [INFO] [comm_server] לקוח מחובר: CLIENT-0005 מ-('127.0.0.1', 64813)
+[2026-05-14 20:41:09,748] [INFO] [ground_station] [GROUND] New client: CLIENT-0005 from ('127.0.0.1', 64813)
+[2026-05-14 20:41:10,748] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:41:10,748] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:41:10,749] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:41:10,754] [INFO] [satellite] [SAT-001] Hamming corrected 197 bits
+[2026-05-14 20:41:10,754] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:41:10,756] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:41:10,757] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:41:12,760] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:41:15,768] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:41:15,768] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:41:20,769] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:41:20,769] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:41:20,770] [INFO] [comm_server] לקוח מחובר: CLIENT-0006 מ-('127.0.0.1', 64869)
+[2026-05-14 20:41:20,770] [INFO] [ground_station] [GROUND] New client: CLIENT-0006 from ('127.0.0.1', 64869)
+[2026-05-14 20:41:21,765] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:41:21,766] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:41:21,770] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:41:21,772] [INFO] [satellite] [SAT-001] Hamming corrected 187 bits
+[2026-05-14 20:41:21,773] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:41:21,775] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:41:21,776] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:41:22,774] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:41:25,776] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:41:26,743] [WARNING] [anomaly_detector] [ANOMALY] [WARNING] battery_fast_drain: Fast battery drain: 7.8%/min
+[2026-05-14 20:41:26,780] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:41:26,780] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:41:27,710] [WARNING] [comm_server] לקוח CLIENT-0001 - timeout, מנתק
+[2026-05-14 20:41:27,710] [INFO] [comm_server] לקוח מנותק: CLIENT-0001
+[2026-05-14 20:41:27,710] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0001
+[2026-05-14 20:41:31,781] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:41:31,782] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:41:31,782] [INFO] [comm_server] לקוח מחובר: CLIENT-0007 מ-('127.0.0.1', 64871)
+[2026-05-14 20:41:31,782] [INFO] [ground_station] [GROUND] New client: CLIENT-0007 from ('127.0.0.1', 64871)
+[2026-05-14 20:41:32,779] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:41:32,779] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:41:32,779] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:41:32,783] [INFO] [satellite] [SAT-001] Hamming corrected 192 bits
+[2026-05-14 20:41:32,784] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:41:32,786] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:41:32,788] [INFO] [ground_station] [GROUND] Hamming corrected 14 bits
+[2026-05-14 20:41:32,790] [INFO] [ground_station] [GROUND] Hamming corrected 12 bits
+[2026-05-14 20:41:37,789] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:41:37,791] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:41:37,791] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:41:42,721] [WARNING] [comm_server] לקוח CLIENT-0002 - timeout, מנתק
+[2026-05-14 20:41:42,721] [INFO] [comm_server] לקוח מנותק: CLIENT-0002
+[2026-05-14 20:41:42,721] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0002
+[2026-05-14 20:41:42,792] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:41:42,793] [INFO] [comm_server] לקוח מחובר: CLIENT-0008 מ-('127.0.0.1', 57497)
+[2026-05-14 20:41:42,793] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:41:42,793] [INFO] [ground_station] [GROUND] New client: CLIENT-0008 from ('127.0.0.1', 57497)
+[2026-05-14 20:41:43,794] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:41:43,794] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:41:43,797] [INFO] [satellite] [SAT-001] Hamming corrected 188 bits
+[2026-05-14 20:41:43,797] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:41:43,798] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:41:43,801] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:41:43,803] [INFO] [ground_station] [GROUND] Hamming corrected 13 bits
+[2026-05-14 20:41:47,805] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:41:48,814] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:41:48,815] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:41:52,732] [WARNING] [comm_server] לקוח CLIENT-0003 - timeout, מנתק
+[2026-05-14 20:41:52,732] [INFO] [comm_server] לקוח מנותק: CLIENT-0003
+[2026-05-14 20:41:52,733] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0003
+[2026-05-14 20:41:53,815] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:41:53,816] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:41:53,816] [INFO] [comm_server] לקוח מחובר: CLIENT-0009 מ-('127.0.0.1', 57357)
+[2026-05-14 20:41:53,816] [INFO] [ground_station] [GROUND] New client: CLIENT-0009 from ('127.0.0.1', 57357)
+[2026-05-14 20:41:54,810] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:41:54,811] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:41:54,811] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:41:54,814] [INFO] [satellite] [SAT-001] Hamming corrected 199 bits
+[2026-05-14 20:41:54,814] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:41:54,817] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:41:54,818] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:41:57,820] [INFO] [ground_station] [GROUND] Hamming corrected 16 bits
+[2026-05-14 20:41:58,826] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:41:59,829] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:41:59,829] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:42:02,741] [WARNING] [comm_server] לקוח CLIENT-0004 - timeout, מנתק
+[2026-05-14 20:42:02,741] [INFO] [comm_server] לקוח מנותק: CLIENT-0004
+[2026-05-14 20:42:02,742] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0004
+[2026-05-14 20:42:04,831] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:42:04,831] [INFO] [comm_server] לקוח מחובר: CLIENT-0010 מ-('127.0.0.1', 50845)
+[2026-05-14 20:42:04,832] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:42:04,832] [INFO] [ground_station] [GROUND] New client: CLIENT-0010 from ('127.0.0.1', 50845)
+[2026-05-14 20:42:05,829] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:42:05,829] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:42:05,830] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:42:05,832] [WARNING] [ground_station] [GROUND] Invalid signature from SAT-001!
+[2026-05-14 20:42:05,836] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:42:07,835] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:42:09,834] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:42:09,834] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:42:12,761] [WARNING] [comm_server] לקוח CLIENT-0005 - timeout, מנתק
+[2026-05-14 20:42:12,761] [INFO] [comm_server] לקוח מנותק: CLIENT-0005
+[2026-05-14 20:42:12,762] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0005
+[2026-05-14 20:42:14,837] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:42:14,837] [INFO] [comm_server] לקוח מחובר: CLIENT-0011 מ-('127.0.0.1', 53775)
+[2026-05-14 20:42:14,837] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:42:14,837] [INFO] [ground_station] [GROUND] New client: CLIENT-0011 from ('127.0.0.1', 53775)
+[2026-05-14 20:42:14,840] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:42:14,840] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:42:14,840] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:42:14,842] [INFO] [satellite] [SAT-001] Hamming corrected 191 bits
+[2026-05-14 20:42:14,843] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:42:14,844] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:42:14,845] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:42:17,846] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:42:19,848] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:42:19,848] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:42:24,850] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:42:24,851] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:42:24,851] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:42:24,851] [INFO] [comm_server] לקוח מחובר: CLIENT-0012 מ-('127.0.0.1', 52482)
+[2026-05-14 20:42:24,854] [INFO] [ground_station] [GROUND] New client: CLIENT-0012 from ('127.0.0.1', 52482)
+[2026-05-14 20:42:24,856] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:42:25,779] [WARNING] [comm_server] לקוח CLIENT-0006 - timeout, מנתק
+[2026-05-14 20:42:25,779] [INFO] [comm_server] לקוח מנותק: CLIENT-0006
+[2026-05-14 20:42:25,780] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0006
+[2026-05-14 20:42:25,854] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:42:25,855] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:42:25,857] [INFO] [satellite] [SAT-001] Hamming corrected 193 bits
+[2026-05-14 20:42:25,858] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:42:25,860] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:42:27,859] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:42:29,860] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:42:30,859] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:42:30,859] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:42:35,862] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:42:35,862] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:42:35,862] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:42:35,862] [INFO] [comm_server] לקוח מחובר: CLIENT-0013 מ-('127.0.0.1', 52485)
+[2026-05-14 20:42:35,864] [INFO] [ground_station] [GROUND] New client: CLIENT-0013 from ('127.0.0.1', 52485)
+[2026-05-14 20:42:35,865] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:42:36,865] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:42:36,865] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:42:36,867] [INFO] [satellite] [SAT-001] Hamming corrected 187 bits
+[2026-05-14 20:42:36,868] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:42:36,871] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:42:37,788] [WARNING] [comm_server] לקוח CLIENT-0007 - timeout, מנתק
+[2026-05-14 20:42:37,788] [INFO] [comm_server] לקוח מנותק: CLIENT-0007
+[2026-05-14 20:42:37,788] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0007
+[2026-05-14 20:42:37,868] [INFO] [ground_station] [GROUND] Hamming corrected 15 bits
+[2026-05-14 20:42:41,871] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:42:41,871] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:42:46,872] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:42:46,873] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:42:46,873] [INFO] [comm_server] לקוח מחובר: CLIENT-0014 מ-('127.0.0.1', 60304)
+[2026-05-14 20:42:46,874] [INFO] [ground_station] [GROUND] New client: CLIENT-0014 from ('127.0.0.1', 60304)
+[2026-05-14 20:42:47,805] [WARNING] [comm_server] לקוח CLIENT-0008 - timeout, מנתק
+[2026-05-14 20:42:47,805] [INFO] [comm_server] לקוח מנותק: CLIENT-0008
+[2026-05-14 20:42:47,806] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0008
+[2026-05-14 20:42:47,873] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:42:47,874] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:42:47,874] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:42:47,879] [INFO] [satellite] [SAT-001] Hamming corrected 188 bits
+[2026-05-14 20:42:47,880] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:42:47,882] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:42:47,883] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:42:47,886] [INFO] [ground_station] [GROUND] Hamming corrected 11 bits
+[2026-05-14 20:42:52,884] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:42:52,891] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:42:52,891] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:42:57,893] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:42:57,894] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:42:57,894] [INFO] [comm_server] לקוח מחובר: CLIENT-0015 מ-('127.0.0.1', 49815)
+[2026-05-14 20:42:57,895] [INFO] [ground_station] [GROUND] New client: CLIENT-0015 from ('127.0.0.1', 49815)
+[2026-05-14 20:42:58,827] [WARNING] [comm_server] לקוח CLIENT-0009 - timeout, מנתק
+[2026-05-14 20:42:58,828] [INFO] [comm_server] לקוח מנותק: CLIENT-0009
+[2026-05-14 20:42:58,828] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0009
+[2026-05-14 20:42:58,893] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:42:58,894] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:42:58,894] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:42:58,897] [INFO] [satellite] [SAT-001] Hamming corrected 197 bits
+[2026-05-14 20:42:58,898] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:42:58,898] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:42:58,899] [INFO] [ground_station] [GROUND] Hamming corrected 13 bits
+[2026-05-14 20:43:02,901] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:43:02,905] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:43:03,903] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:43:03,903] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:43:07,836] [WARNING] [comm_server] לקוח CLIENT-0010 - timeout, מנתק
+[2026-05-14 20:43:07,836] [INFO] [comm_server] לקוח מנותק: CLIENT-0010
+[2026-05-14 20:43:07,837] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0010
+[2026-05-14 20:43:08,905] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:43:08,906] [INFO] [comm_server] לקוח מחובר: CLIENT-0016 מ-('127.0.0.1', 50889)
+[2026-05-14 20:43:08,906] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:43:08,906] [INFO] [ground_station] [GROUND] New client: CLIENT-0016 from ('127.0.0.1', 50889)
+[2026-05-14 20:43:09,906] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:43:09,906] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:43:09,907] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:43:09,908] [INFO] [satellite] [SAT-001] Hamming corrected 206 bits
+[2026-05-14 20:43:09,910] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:43:09,913] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:43:09,915] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:43:12,914] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:43:14,915] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:43:14,915] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:43:17,846] [WARNING] [comm_server] לקוח CLIENT-0011 - timeout, מנתק
+[2026-05-14 20:43:17,846] [INFO] [comm_server] לקוח מנותק: CLIENT-0011
+[2026-05-14 20:43:17,846] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0011
+[2026-05-14 20:43:19,916] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:43:19,918] [INFO] [comm_server] לקוח מחובר: CLIENT-0017 מ-('127.0.0.1', 50891)
+[2026-05-14 20:43:19,918] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:43:19,918] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:43:19,918] [INFO] [ground_station] [GROUND] New client: CLIENT-0017 from ('127.0.0.1', 50891)
+[2026-05-14 20:43:19,922] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:43:20,922] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:43:20,922] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:43:20,924] [INFO] [satellite] [SAT-001] Hamming corrected 190 bits
+[2026-05-14 20:43:20,924] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:43:20,925] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:43:22,925] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:43:25,933] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:43:25,933] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:43:29,860] [WARNING] [comm_server] לקוח CLIENT-0012 - timeout, מנתק
+[2026-05-14 20:43:29,860] [INFO] [comm_server] לקוח מנותק: CLIENT-0012
+[2026-05-14 20:43:29,861] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0012
+[2026-05-14 20:43:30,935] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:43:30,935] [INFO] [comm_server] לקוח מחובר: CLIENT-0018 מ-('127.0.0.1', 63229)
+[2026-05-14 20:43:30,936] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:43:30,936] [INFO] [ground_station] [GROUND] New client: CLIENT-0018 from ('127.0.0.1', 63229)
+[2026-05-14 20:43:31,932] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:43:31,932] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:43:31,935] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:43:31,937] [INFO] [satellite] [SAT-001] Hamming corrected 195 bits
+[2026-05-14 20:43:31,938] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:43:31,939] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:43:31,942] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:43:32,939] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:43:32,939] [WARNING] [ground_station] [GROUND] Invalid signature from SAT-001!
+[2026-05-14 20:43:34,941] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:43:36,940] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:43:36,940] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:43:37,868] [WARNING] [comm_server] לקוח CLIENT-0013 - timeout, מנתק
+[2026-05-14 20:43:37,868] [INFO] [comm_server] לקוח מנותק: CLIENT-0013
+[2026-05-14 20:43:37,869] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0013
+[2026-05-14 20:43:41,942] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:43:41,942] [INFO] [comm_server] לקוח מחובר: CLIENT-0019 מ-('127.0.0.1', 52403)
+[2026-05-14 20:43:41,942] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:43:41,942] [INFO] [ground_station] [GROUND] New client: CLIENT-0019 from ('127.0.0.1', 52403)
+[2026-05-14 20:43:41,944] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:43:41,947] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:43:42,946] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:43:42,948] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:43:42,950] [INFO] [satellite] [SAT-001] Hamming corrected 188 bits
+[2026-05-14 20:43:42,951] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:43:42,951] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:43:42,953] [INFO] [ground_station] [GROUND] Hamming corrected 14 bits
+[2026-05-14 20:43:47,954] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:43:47,960] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:43:47,960] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:43:52,884] [WARNING] [comm_server] לקוח CLIENT-0014 - timeout, מנתק
+[2026-05-14 20:43:52,884] [INFO] [comm_server] לקוח מנותק: CLIENT-0014
+[2026-05-14 20:43:52,885] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0014
+[2026-05-14 20:43:52,961] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:43:52,962] [INFO] [comm_server] לקוח מחובר: CLIENT-0020 מ-('127.0.0.1', 60317)
+[2026-05-14 20:43:52,962] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:43:52,962] [INFO] [ground_station] [GROUND] New client: CLIENT-0020 from ('127.0.0.1', 60317)
+[2026-05-14 20:43:53,958] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:43:53,959] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:43:53,959] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:43:53,962] [INFO] [satellite] [SAT-001] Hamming corrected 194 bits
+[2026-05-14 20:43:53,964] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:43:53,967] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:43:53,968] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:43:57,967] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:43:58,976] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:43:58,976] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:44:02,907] [WARNING] [comm_server] לקוח CLIENT-0015 - timeout, מנתק
+[2026-05-14 20:44:02,907] [INFO] [comm_server] לקוח מנותק: CLIENT-0015
+[2026-05-14 20:44:02,908] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0015
+[2026-05-14 20:44:03,978] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:44:03,979] [INFO] [comm_server] לקוח מחובר: CLIENT-0021 מ-('127.0.0.1', 60320)
+[2026-05-14 20:44:03,979] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:44:03,979] [INFO] [ground_station] [GROUND] New client: CLIENT-0021 from ('127.0.0.1', 60320)
+[2026-05-14 20:44:04,971] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:44:04,972] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:44:04,972] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:44:04,976] [INFO] [satellite] [SAT-001] Hamming corrected 195 bits
+[2026-05-14 20:44:04,978] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:44:04,979] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:44:04,980] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:44:07,979] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:44:09,991] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:44:09,991] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:44:12,913] [WARNING] [comm_server] לקוח CLIENT-0016 - timeout, מנתק
+[2026-05-14 20:44:12,913] [INFO] [comm_server] לקוח מנותק: CLIENT-0016
+[2026-05-14 20:44:12,914] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0016
+[2026-05-14 20:44:14,992] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:44:14,993] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:44:14,994] [INFO] [comm_server] לקוח מחובר: CLIENT-0022 מ-('127.0.0.1', 51169)
+[2026-05-14 20:44:14,994] [INFO] [ground_station] [GROUND] New client: CLIENT-0022 from ('127.0.0.1', 51169)
+[2026-05-14 20:44:15,985] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:44:15,985] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:44:15,986] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:44:15,989] [INFO] [satellite] [SAT-001] Hamming corrected 193 bits
+[2026-05-14 20:44:15,990] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:44:15,993] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:44:15,993] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:44:17,996] [INFO] [ground_station] [GROUND] Hamming corrected 11 bits
+[2026-05-14 20:44:21,001] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:44:21,001] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:44:22,925] [WARNING] [comm_server] לקוח CLIENT-0017 - timeout, מנתק
+[2026-05-14 20:44:22,925] [INFO] [comm_server] לקוח מנותק: CLIENT-0017
+[2026-05-14 20:44:22,926] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0017
+[2026-05-14 20:44:26,004] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:44:26,004] [INFO] [comm_server] לקוח מחובר: CLIENT-0023 מ-('127.0.0.1', 52080)
+[2026-05-14 20:44:26,004] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:44:26,005] [INFO] [ground_station] [GROUND] New client: CLIENT-0023 from ('127.0.0.1', 52080)
+[2026-05-14 20:44:27,001] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:44:27,002] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:44:27,004] [INFO] [satellite] [SAT-001] Hamming corrected 192 bits
+[2026-05-14 20:44:27,005] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:44:27,008] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:44:27,008] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:44:27,009] [WARNING] [ground_station] [GROUND] Invalid signature from SAT-001!
+[2026-05-14 20:44:28,008] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:44:28,009] [WARNING] [ground_station] [GROUND] Invalid signature from SAT-001!
+[2026-05-14 20:44:32,019] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:44:32,019] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:44:34,941] [WARNING] [comm_server] לקוח CLIENT-0018 - timeout, מנתק
+[2026-05-14 20:44:34,941] [INFO] [comm_server] לקוח מנותק: CLIENT-0018
+[2026-05-14 20:44:34,942] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0018
+[2026-05-14 20:44:37,022] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:44:37,022] [INFO] [comm_server] לקוח מחובר: CLIENT-0024 מ-('127.0.0.1', 52084)
+[2026-05-14 20:44:37,022] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:44:37,022] [INFO] [ground_station] [GROUND] New client: CLIENT-0024 from ('127.0.0.1', 52084)
+[2026-05-14 20:44:38,015] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:44:38,016] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:44:38,016] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:44:38,019] [INFO] [satellite] [SAT-001] Hamming corrected 194 bits
+[2026-05-14 20:44:38,021] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:44:38,023] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:44:38,024] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:44:38,028] [INFO] [ground_station] [GROUND] Hamming corrected 8 bits
+[2026-05-14 20:44:42,026] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:44:43,028] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:44:43,034] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:44:43,034] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:44:47,952] [WARNING] [comm_server] לקוח CLIENT-0019 - timeout, מנתק
+[2026-05-14 20:44:47,952] [INFO] [comm_server] לקוח מנותק: CLIENT-0019
+[2026-05-14 20:44:47,952] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0019
+[2026-05-14 20:44:48,031] [INFO] [satellite] [SAT-001] TRANSMITTING → SLEEPING
+[2026-05-14 20:44:48,031] [INFO] [satellite] [SAT-001] Left range
+[2026-05-14 20:44:48,035] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:44:48,035] [INFO] [comm_server] לקוח מחובר: CLIENT-0025 מ-('127.0.0.1', 53019)
+[2026-05-14 20:44:48,035] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:44:48,035] [INFO] [ground_station] [GROUND] New client: CLIENT-0025 from ('127.0.0.1', 53019)
+[2026-05-14 20:44:53,041] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:44:53,041] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:44:57,966] [WARNING] [comm_server] לקוח CLIENT-0020 - timeout, מנתק
+[2026-05-14 20:44:57,966] [INFO] [comm_server] לקוח מנותק: CLIENT-0020
+[2026-05-14 20:44:57,966] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0020
+[2026-05-14 20:44:58,042] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:44:58,042] [INFO] [comm_server] לקוח מחובר: CLIENT-0026 מ-('127.0.0.1', 53020)
+[2026-05-14 20:44:58,042] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:44:58,044] [INFO] [ground_station] [GROUND] New client: CLIENT-0026 from ('127.0.0.1', 53020)
+[2026-05-14 20:45:03,053] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:45:03,053] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:45:08,054] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:45:08,055] [INFO] [comm_server] לקוח מחובר: CLIENT-0027 מ-('127.0.0.1', 57540)
+[2026-05-14 20:45:08,055] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:45:08,055] [INFO] [ground_station] [GROUND] New client: CLIENT-0027 from ('127.0.0.1', 57540)
+[2026-05-14 20:45:08,982] [WARNING] [comm_server] לקוח CLIENT-0021 - timeout, מנתק
+[2026-05-14 20:45:08,982] [INFO] [comm_server] לקוח מנותק: CLIENT-0021
+[2026-05-14 20:45:08,983] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0021
+[2026-05-14 20:45:13,063] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:45:13,063] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:45:17,998] [WARNING] [comm_server] לקוח CLIENT-0022 - timeout, מנתק
+[2026-05-14 20:45:17,998] [INFO] [comm_server] לקוח מנותק: CLIENT-0022
+[2026-05-14 20:45:17,999] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0022
+[2026-05-14 20:45:18,064] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:45:18,065] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:45:18,065] [INFO] [comm_server] לקוח מחובר: CLIENT-0028 מ-('127.0.0.1', 51091)
+[2026-05-14 20:45:18,065] [INFO] [ground_station] [GROUND] New client: CLIENT-0028 from ('127.0.0.1', 51091)
+[2026-05-14 20:45:23,045] [INFO] [satellite] [SAT-001] SLEEPING → RECEIVING_COMMANDS
+[2026-05-14 20:45:23,045] [INFO] [satellite] [SAT-001] Entered range (orbit #1)
+[2026-05-14 20:45:23,046] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:45:23,047] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:45:23,047] [INFO] [satellite] [SAT-001] Transmitting 7 stored messages
+[2026-05-14 20:45:23,049] [INFO] [satellite] [SAT-001] Hamming corrected 191 bits
+[2026-05-14 20:45:23,050] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:45:23,052] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:45:23,058] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:45:23,059] [INFO] [satellite] [SAT-001] RECEIVING_COMMANDS → TRANSMITTING
+[2026-05-14 20:45:23,062] [INFO] [ground_station] [GROUND] Hamming corrected 17 bits
+[2026-05-14 20:45:23,065] [INFO] [ground_station] [GROUND] Hamming corrected 15 bits
+[2026-05-14 20:45:23,069] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:45:23,071] [INFO] [ground_station] [GROUND] Hamming corrected 13 bits
+[2026-05-14 20:45:23,071] [WARNING] [ground_station] [GROUND] Invalid signature from SAT-001!
+[2026-05-14 20:45:23,074] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:45:23,076] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:45:23,081] [INFO] [ground_station] [GROUND] Hamming corrected 12 bits
+[2026-05-14 20:45:23,084] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:45:28,009] [WARNING] [comm_server] לקוח CLIENT-0023 - timeout, מנתק
+[2026-05-14 20:45:28,009] [INFO] [comm_server] לקוח מנותק: CLIENT-0023
+[2026-05-14 20:45:28,009] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0023
+[2026-05-14 20:45:28,061] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:45:28,061] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:45:33,063] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:45:33,064] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:45:33,064] [INFO] [comm_server] לקוח מחובר: CLIENT-0029 מ-('127.0.0.1', 51691)
+[2026-05-14 20:45:33,065] [INFO] [ground_station] [GROUND] New client: CLIENT-0029 from ('127.0.0.1', 51691)
+[2026-05-14 20:45:33,073] [INFO] [ground_station] [GROUND] Hamming corrected 2 bits
+[2026-05-14 20:45:33,074] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:45:33,074] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:45:33,077] [INFO] [satellite] [SAT-001] Hamming corrected 188 bits
+[2026-05-14 20:45:33,078] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:45:33,078] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:45:33,080] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:45:33,082] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:45:38,083] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:45:38,085] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:45:38,086] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:45:38,087] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:45:43,026] [WARNING] [comm_server] לקוח CLIENT-0024 - timeout, מנתק
+[2026-05-14 20:45:43,026] [INFO] [comm_server] לקוח מנותק: CLIENT-0024
+[2026-05-14 20:45:43,026] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0024
+[2026-05-14 20:45:43,086] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:45:43,086] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:45:43,086] [INFO] [comm_server] לקוח מחובר: CLIENT-0030 מ-('127.0.0.1', 65138)
+[2026-05-14 20:45:43,088] [INFO] [ground_station] [GROUND] New client: CLIENT-0030 from ('127.0.0.1', 65138)
+[2026-05-14 20:45:44,088] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:45:44,088] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:45:44,091] [INFO] [satellite] [SAT-001] Hamming corrected 191 bits
+[2026-05-14 20:45:44,091] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:45:44,093] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:45:44,095] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:45:48,035] [WARNING] [comm_server] לקוח CLIENT-0025 - timeout, מנתק
+[2026-05-14 20:45:48,035] [INFO] [comm_server] לקוח מנותק: CLIENT-0025
+[2026-05-14 20:45:48,037] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0025
+[2026-05-14 20:45:48,093] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:45:49,099] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:45:49,099] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:45:54,101] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:45:54,101] [INFO] [comm_server] לקוח מחובר: CLIENT-0031 מ-('127.0.0.1', 64533)
+[2026-05-14 20:45:54,101] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:45:54,102] [INFO] [ground_station] [GROUND] New client: CLIENT-0031 from ('127.0.0.1', 64533)
+[2026-05-14 20:45:55,096] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:45:55,096] [INFO] [ground_station] [GROUND] Hamming corrected 4 bits
+[2026-05-14 20:45:55,097] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:45:55,103] [INFO] [satellite] [SAT-001] Hamming corrected 200 bits
+[2026-05-14 20:45:55,104] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:45:55,105] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:45:55,108] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:45:55,111] [INFO] [ground_station] [GROUND] Hamming corrected 1 bits
+[2026-05-14 20:45:58,042] [WARNING] [comm_server] לקוח CLIENT-0026 - timeout, מנתק
+[2026-05-14 20:45:58,042] [INFO] [comm_server] לקוח מנותק: CLIENT-0026
+[2026-05-14 20:45:58,042] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0026
+[2026-05-14 20:45:58,107] [INFO] [ground_station] [GROUND] Hamming corrected 11 bits
+[2026-05-14 20:46:00,118] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:46:00,118] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:46:05,121] [INFO] [comm_server] לקוח מחובר: CLIENT-0032 מ-('127.0.0.1', 56469)
+[2026-05-14 20:46:05,121] [INFO] [ground_station] [GROUND] New client: CLIENT-0032 from ('127.0.0.1', 56469)
+[2026-05-14 20:46:05,145] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:46:05,145] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:46:06,117] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:46:06,117] [INFO] [ground_station] [GROUND] Hamming corrected 6 bits
+[2026-05-14 20:46:06,117] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:46:06,122] [INFO] [satellite] [SAT-001] Hamming corrected 201 bits
+[2026-05-14 20:46:06,122] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:46:06,124] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:46:06,125] [INFO] [ground_station] [GROUND] Hamming corrected 9 bits
+[2026-05-14 20:46:08,055] [WARNING] [comm_server] לקוח CLIENT-0027 - timeout, מנתק
+[2026-05-14 20:46:08,055] [INFO] [comm_server] לקוח מנותק: CLIENT-0027
+[2026-05-14 20:46:08,056] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0027
+[2026-05-14 20:46:08,125] [INFO] [ground_station] [GROUND] Hamming corrected 11 bits
+[2026-05-14 20:46:11,138] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:46:11,138] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:46:16,139] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:46:16,140] [INFO] [comm_server] לקוח מחובר: CLIENT-0033 מ-('127.0.0.1', 54339)
+[2026-05-14 20:46:16,140] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:46:16,140] [INFO] [ground_station] [GROUND] New client: CLIENT-0033 from ('127.0.0.1', 54339)
+[2026-05-14 20:46:17,131] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:46:17,131] [INFO] [ground_station] [GROUND] Hamming corrected 3 bits
+[2026-05-14 20:46:17,131] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:46:17,133] [INFO] [satellite] [SAT-001] Hamming corrected 178 bits
+[2026-05-14 20:46:17,135] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:46:17,137] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:46:17,138] [INFO] [ground_station] [GROUND] Hamming corrected 11 bits
+[2026-05-14 20:46:18,142] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:46:22,135] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:46:22,135] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:46:23,085] [WARNING] [comm_server] לקוח CLIENT-0028 - timeout, מנתק
+[2026-05-14 20:46:23,085] [INFO] [comm_server] לקוח מנותק: CLIENT-0028
+[2026-05-14 20:46:23,085] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0028
+[2026-05-14 20:46:27,136] [INFO] [comm_server] [SAT-001] מחובר לשרת 127.0.0.1:9000
+[2026-05-14 20:46:27,138] [INFO] [comm_server] לקוח מחובר: CLIENT-0034 מ-('127.0.0.1', 54340)
+[2026-05-14 20:46:27,138] [INFO] [satellite] [SAT-001] TCP connected to ground station
+[2026-05-14 20:46:27,138] [INFO] [ground_station] [GROUND] New client: CLIENT-0034 from ('127.0.0.1', 54340)
+[2026-05-14 20:46:27,148] [INFO] [satellite] [SAT-001] Sent ECDH init
+[2026-05-14 20:46:27,148] [INFO] [satellite] [SAT-001] Transmitting 1 stored messages
+[2026-05-14 20:46:27,149] [INFO] [ground_station] [GROUND] Hamming corrected 7 bits
+[2026-05-14 20:46:27,151] [INFO] [satellite] [SAT-001] Hamming corrected 195 bits
+[2026-05-14 20:46:27,151] [WARNING] [satellite] [SAT-001] Invalid signature!
+[2026-05-14 20:46:27,154] [INFO] [ground_station] [GROUND] ECDH complete with SAT-001
+[2026-05-14 20:46:27,155] [INFO] [ground_station] [GROUND] Hamming corrected 10 bits
+[2026-05-14 20:46:28,152] [INFO] [ground_station] [GROUND] Hamming corrected 5 bits
+[2026-05-14 20:46:32,162] [WARNING] [comm_server] [SAT-001] החיבור נותק, מנסה שוב...
+[2026-05-14 20:46:32,162] [WARNING] [satellite] [SAT-001] TCP disconnected
+[2026-05-14 20:46:33,398] [INFO] [__main__] Shutting down…
+[2026-05-14 20:46:33,399] [INFO] [operator_client] [OperatorClient] Recv loop ended
+[2026-05-14 20:46:33,399] [INFO] [operator_server] [OperatorServer] Client disconnected: 127.0.0.1:53663
+[2026-05-14 20:46:33,399] [INFO] [operator_client] [OperatorClient] Disconnected
+[2026-05-14 20:46:33,401] [INFO] [comm_server] לקוח מנותק: CLIENT-0029
+[2026-05-14 20:46:33,401] [INFO] [comm_server] לקוח מנותק: CLIENT-0030
+[2026-05-14 20:46:33,401] [INFO] [comm_server] לקוח מנותק: CLIENT-0032
+[2026-05-14 20:46:33,401] [INFO] [comm_server] לקוח מנותק: CLIENT-0031
+[2026-05-14 20:46:33,402] [INFO] [comm_server] לקוח מנותק: CLIENT-0033
+[2026-05-14 20:46:33,402] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0029
+[2026-05-14 20:46:33,402] [INFO] [comm_server] לקוח מנותק: CLIENT-0034
+[2026-05-14 20:46:33,402] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0030
+[2026-05-14 20:46:33,402] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0032
+[2026-05-14 20:46:33,402] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0031
+[2026-05-14 20:46:33,402] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0033
+[2026-05-14 20:46:33,403] [INFO] [ground_station] [GROUND] Client disconnected: CLIENT-0034

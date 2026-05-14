@@ -1,0 +1,39 @@
+=== START ===
+imports OK
+
+--- בדיקה 1: TCP ריבוי לקוחות (5) ---
+  client_count=5
+  server received: 5/5
+  broadcast reached: 5/5
+[PASS] TCP ריבוי לקוחות
+
+--- בדיקה 2: Rate Limiter ---
+  allowed=5 blocked=3
+[PASS] Rate Limiter
+
+--- בדיקה 3: אינטגרציה מלאה ---
+  ממתין לחיבור TCP...
+  [t=1s] TCP connected!
+  ממתין ל-ECDH...
+  [t=1s] ECDH done! AES-256-GCM active
+  ממתין לטלמטריה...
+  [t=1s] telemetry! temp=32.2 batt=100.0%
+  שולח PING...
+  [t=1s] ev=['telemetry', 'heartbeat', 'command_sent']
+  [t=2s] ev=['telemetry', 'heartbeat', 'command_sent']
+  [t=3s] ev=['telemetry', 'heartbeat', 'command_sent']
+  [t=4s] ev=['telemetry', 'heartbeat', 'command_sent']
+  [t=5s] ev=['telemetry', 'heartbeat', 'command_sent']
+  [t=6s] ev=['telemetry', 'heartbeat', 'command_sent']
+  [t=7s] ev=['telemetry', 'heartbeat', 'command_sent']
+  [t=8s] ev=['telemetry', 'heartbeat', 'command_sent']
+  [t=9s] ev=['telemetry', 'heartbeat', 'command_sent']
+  [t=10s] ev=['telemetry', 'heartbeat', 'command_sent']
+  cmd_logs in DB: 1
+
+
+--- בדיקה 4: ריבוי לווייניים (3) ---
+  connected satellites: 3/3
+  Broadcast sent to all 3 satellites
+
+=== ALL TESTS PASSED ===
